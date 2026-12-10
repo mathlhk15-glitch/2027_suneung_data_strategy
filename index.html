@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>숫자가 말하는 고3 공부법 | 2027 수능 데이터 리포트 · 창원경일고</title>
+<meta name="description" content="2027학년도 수능 채점 결과(평가원)를 분석해 예비 고3에게 필요한 12가지 학습 전략을 정리한 창원경일고 진로진학부 자료">
+<meta name="theme-color" content="#F4EEE3">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&display=swap">
+<style>
+:root{
+  --paper:#F4EEE3; --paper2:#EAE2D3; --card:#FFFDF8;
+  --ink:#17213A; --ink2:#3E4860; --mute:#6F7686; --line:#D8CEBD;
+  --red:#D9442B; --red-soft:#F7D9D0; --teal:#1E7568; --teal-soft:#D3EAE4;
+  --mark:#FFD84D; --blue:#2F5DA8;
+  --serif:"Noto Serif KR","Nanum Myeongjo",serif;
+  --sans:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:16.5px;line-height:1.72;word-break:keep-all;overflow-x:hidden;
+  background-image:radial-gradient(rgba(23,33,58,.05) 1px,transparent 1px);background-size:18px 18px}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer;color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.num{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.mk{background:linear-gradient(transparent 58%,var(--mark) 58%);padding:0 2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:4px}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;padding:22px 0 40px;overflow:hidden}
+.mast{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--ink2);border-bottom:2px solid var(--ink);padding-bottom:8px}
+.mast b{color:var(--red)}
+.mast2{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);border-bottom:1px solid var(--ink);padding:4px 0 6px;margin-bottom:26px}
+.kicker{display:inline-block;font-size:13px;font-weight:800;color:var(--red);letter-spacing:.04em;margin-bottom:10px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,9.6vw,64px);line-height:1.13;letter-spacing:-.04em}
+.hero h1 .r{color:var(--red)}
+.hero .lede{margin-top:16px;font-size:clamp(16px,4.2vw,19px);color:var(--ink2);max-width:36em}
+.bignum{margin:26px 0 8px;display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.bignum .n{font-family:var(--serif);font-weight:900;font-size:clamp(62px,21vw,128px);line-height:.9;color:var(--ink);letter-spacing:-.05em}
+.bignum .u{font-size:22px;font-weight:800;padding-bottom:8px}
+.bignum .c{font-size:14px;color:var(--mute);width:100%}
+.crowd{display:grid;grid-template-columns:repeat(25,1fr);gap:3px;margin:16px 0 6px}
+.crowd i{display:block;aspect-ratio:1;border-radius:50%;background:var(--ink);opacity:.14;transform:scale(.4);transition:transform .4s,opacity .4s,background .4s}
+.crowd i.on{opacity:1;transform:scale(1);background:var(--red)}
+.crowd-cap{font-size:13px;color:var(--mute)}
+.hero-cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:#fff;font-weight:800;font-size:15.5px;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.stamp{position:absolute;right:-4px;top:168px;width:104px;height:104px;border:3px solid var(--red);border-radius:50%;color:var(--red);display:grid;place-items:center;text-align:center;font-weight:900;font-size:13px;line-height:1.25;transform:rotate(12deg);opacity:.85}
+.stamp b{font-size:24px;display:block;font-family:var(--serif)}
+@media (max-width:420px){.stamp{width:84px;height:84px;font-size:11px;top:150px}.stamp b{font-size:19px}}
+@media (max-width:360px){.stamp{width:66px;height:66px;font-size:9.5px;top:176px;right:-2px}.stamp b{font-size:15px}.mast2{font-size:10.5px}}
+
+/* ---------- NAV ---------- */
+.toc{position:sticky;top:0;z-index:30;background:rgba(244,238,227,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:9px 18px}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc a{flex:none;font-size:13.5px;font-weight:700;text-decoration:none;padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);white-space:nowrap}
+.toc a.act{background:var(--ink);color:#fff;border-color:var(--ink)}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;background:var(--red);width:0}
+
+/* ---------- PART ---------- */
+.part{padding:46px 0 6px}
+.part-head{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:end;border-bottom:3px double var(--ink);padding-bottom:12px;margin-bottom:8px}
+.part-head .pn{font-family:var(--serif);font-weight:900;font-size:58px;line-height:.85;color:var(--red);grid-row:span 2}
+.part-head small{font-size:12.5px;font-weight:800;letter-spacing:.1em;color:var(--mute)}
+.part-head h2{font-family:var(--serif);font-size:clamp(22px,6vw,30px);line-height:1.25;letter-spacing:-.03em}
+
+.story{padding:30px 0 10px;border-bottom:1px dashed var(--line)}
+.story:last-child{border-bottom:0}
+.sno{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:900;color:var(--teal);letter-spacing:.05em}
+.sno::before{content:"";width:22px;height:2px;background:var(--teal)}
+.story h3{font-size:clamp(21px,5.6vw,26px);line-height:1.35;letter-spacing:-.03em;margin:6px 0 12px;font-weight:800}
+.story p{margin:10px 0;color:var(--ink2)}
+.story p strong{color:var(--ink)}
+.note{font-size:13.5px;color:var(--mute);background:var(--paper2);border-left:3px solid var(--mute);padding:9px 12px;border-radius:0 8px 8px 0;margin:12px 0}
+.src{font-size:12px;color:var(--mute);margin-top:6px}
+.quote{font-family:var(--serif);font-weight:900;font-size:clamp(19px,5vw,23px);line-height:1.45;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 4px;margin:20px 0;text-align:center}
+.quote::before{content:"“";color:var(--red);font-size:1.4em;line-height:0;vertical-align:-.3em;margin-right:4px}
+
+.panel{background:var(--card);border:1.5px solid var(--ink);border-radius:var(--r);padding:16px;margin:16px 0;box-shadow:4px 4px 0 var(--ink)}
+.panel h4{font-size:15px;font-weight:800;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.panel h4 span{font-size:12px;font-weight:600;color:var(--mute)}
+
+.todo{background:var(--teal-soft);border-radius:var(--r);padding:16px 16px 12px;margin:16px 0}
+.todo b.t{display:block;font-size:13px;font-weight:900;color:var(--teal);letter-spacing:.06em;margin-bottom:6px}
+.todo ul{list-style:none}
+.todo li{position:relative;padding-left:22px;margin:6px 0;font-size:15.5px}
+.todo li::before{content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:900}
+.todo p{color:var(--ink);margin:4px 0}
+
+/* stat row */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.stat{border-top:3px solid var(--ink);padding-top:8px}
+.stat .v{font-family:var(--serif);font-weight:900;font-size:clamp(28px,8vw,40px);line-height:1.05;letter-spacing:-.04em}
+.stat .v small{font-size:.45em;font-family:var(--sans);font-weight:800;margin-left:2px}
+.stat .l{font-size:13px;color:var(--mute);font-weight:600}
+.stat.red{border-color:var(--red)} .stat.red .v{color:var(--red)}
+.stat.teal{border-color:var(--teal)} .stat.teal .v{color:var(--teal)}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0}
+.tbl th,.tbl td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{font-size:12.5px;color:var(--mute);font-weight:800;border-bottom:2px solid var(--ink)}
+.tbl td.r,.tbl th.r{text-align:right}
+.tbl tr.hl td{background:var(--red-soft)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+/* ---------- EXPLORER (signature) ---------- */
+.explorer{background:var(--ink);color:#fff;border-radius:18px;padding:18px 16px 16px;margin:20px 0;position:relative;overflow:hidden}
+.explorer::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 24px);pointer-events:none}
+.ex-top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}
+.ex-top .tag{font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--mark)}
+.seg{display:inline-flex;background:rgba(255,255,255,.1);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;color:#fff;font-weight:800;font-size:14px;padding:8px 16px;border-radius:999px;min-height:38px}
+.seg button.on{background:#fff;color:var(--ink)}
+.ex-title{font-size:19px;font-weight:800;margin:10px 0 2px;position:relative;z-index:1}
+.ex-sub{font-size:13.5px;opacity:.75;position:relative;z-index:1}
+.hist{position:relative;z-index:1;margin:14px 0 6px;height:150px;display:flex;align-items:flex-end;gap:1px;touch-action:pan-y}
+.hist div{flex:1;min-width:1px;border-radius:2px 2px 0 0;background:rgba(255,255,255,.28);transition:background .15s;cursor:pointer}
+.hist div.g1{background:#F0A08F}.hist div.g2{background:#E9C46A}.hist div.g3{background:#8FD3C3}.hist div.g4{background:#9DB8E6}
+.hist div.sel{background:var(--mark)!important;box-shadow:0 0 0 1px var(--mark)}
+.hist-ax{display:flex;justify-content:space-between;font-size:11px;opacity:.6;position:relative;z-index:1}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;opacity:.85;margin-top:6px;position:relative;z-index:1}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.ctrl{display:flex;align-items:center;gap:10px;margin:16px 0 8px;position:relative;z-index:1}
+.ctrl button{width:46px;height:46px;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:22px;font-weight:700;flex:none}
+.ctrl input{flex:1;accent-color:var(--mark);height:30px}
+.score-big{display:flex;align-items:baseline;gap:8px;position:relative;z-index:1}
+.score-big .s{font-family:var(--serif);font-weight:900;font-size:54px;line-height:1;color:var(--mark)}
+.score-big .g{font-size:16px;font-weight:900;background:#fff;color:var(--ink);border-radius:6px;padding:2px 8px}
+.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;position:relative;z-index:1}
+.ex-grid div{background:rgba(255,255,255,.08);border-radius:10px;padding:10px 12px}
+.ex-grid small{display:block;font-size:11.5px;opacity:.7;font-weight:600}
+.ex-grid b{font-size:19px;font-weight:800}
+.ex-msg{position:relative;z-index:1;margin-top:12px;background:var(--mark);color:var(--ink);border-radius:10px;padding:11px 13px;font-size:15px;font-weight:700;line-height:1.5}
+.ex-foot{position:relative;z-index:1;font-size:11.5px;opacity:.6;margin-top:10px}
+
+/* bars */
+.hbar{margin:10px 0}
+.hbar .row{display:grid;grid-template-columns:86px 1fr 62px;gap:8px;align-items:center;margin:7px 0;font-size:14px}
+.hbar .track{height:20px;background:var(--paper2);border-radius:4px;overflow:hidden;position:relative}
+.hbar .fill{height:100%;background:var(--ink);width:0;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.hbar .row.hot .fill{background:var(--red)}
+.hbar .row.teal .fill{background:var(--teal)}
+.hbar .v{text-align:right;font-weight:800;font-size:13.5px}
+.stack{display:flex;height:44px;border-radius:8px;overflow:hidden;border:1.5px solid var(--ink);margin:10px 0 6px}
+.stack div{display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;min-width:0;overflow:hidden;white-space:nowrap}
+.stack-leg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:var(--ink2)}
+.stack-leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+
+/* range compare */
+.range{position:relative;height:56px;margin:8px 0 2px}
+.range .axis{position:absolute;left:0;right:0;top:26px;height:4px;background:var(--paper2);border-radius:4px}
+.range .seg2{position:absolute;top:20px;height:16px;border-radius:4px}
+.range .lb{position:absolute;top:0;font-size:12px;font-weight:800;transform:translateX(-50%)}
+.range .lb2{position:absolute;top:38px;font-size:11.5px;color:var(--mute);transform:translateX(-50%)}
+
+/* twin cards */
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.twin>div{border:1.5px solid var(--ink);border-radius:12px;padding:14px 12px;background:var(--card)}
+.twin .h{font-size:13px;font-weight:800;color:var(--mute)}
+.twin .big{font-family:var(--serif);font-size:34px;font-weight:900;line-height:1.1;margin:4px 0}
+.twin .sm{font-size:13px;color:var(--ink2)}
+.twin .dotbar{height:8px;border-radius:4px;background:var(--paper2);margin-top:8px;overflow:hidden}
+.twin .dotbar i{display:block;height:100%;background:var(--red)}
+
+/* english picker */
+.picker{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border:1.5px solid var(--ink);background:var(--card);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px;min-height:42px}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.goal{background:var(--card);border:1.5px dashed var(--red);border-radius:12px;padding:14px;margin-top:8px;font-size:15.5px}
+.goal b{color:var(--red)}
+
+/* donut */
+.donut-wrap{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center}
+@media (max-width:380px){.donut-wrap{grid-template-columns:1fr;justify-items:center}}
+.dl div{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.dl i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* flip */
+.flip{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0}
+.era{border-radius:14px;padding:14px;border:1.5px solid var(--ink)}
+.era.old{background:var(--paper2)}
+.era.new{background:var(--ink);color:#fff}
+.era .yr{font-size:12px;font-weight:900;letter-spacing:.08em;opacity:.8}
+.era .nm{font-family:var(--serif);font-size:22px;font-weight:900;margin:2px 0 8px}
+.era dl{display:grid;grid-template-columns:52px 1fr;gap:6px 10px;font-size:14.5px}
+.era dt{font-weight:800;opacity:.8}
+.arrow{text-align:center;font-weight:900;color:var(--red);font-size:14px}
+@media (min-width:640px){.flip{grid-template-columns:1fr auto 1fr;align-items:stretch}.arrow{align-self:center}}
+
+/* step chart */
+.steps{display:flex;align-items:flex-end;gap:6px;height:170px;margin:14px 0 4px;padding-top:10px}
+.steps .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.steps .bar{width:100%;border-radius:6px 6px 0 0;position:relative;transition:height .8s}
+.steps .cnt{font-size:11px;font-weight:800;margin-bottom:3px}
+.steps .sc{font-size:13px;font-weight:900;margin-top:4px}
+.steps .gd{font-size:11px;font-weight:800;padding:1px 6px;border-radius:4px;color:#fff;margin-top:3px}
+
+/* lang list */
+.lang .row{grid-template-columns:78px 1fr 54px}
+
+/* calc */
+.calc{background:var(--card);border:1.5px solid var(--ink);border-radius:16px;padding:16px;box-shadow:4px 4px 0 var(--red);margin:16px 0}
+.calc .sub{display:grid;grid-template-columns:62px 1fr;align-items:center;gap:8px;margin:8px 0}
+.calc .sub label{font-weight:800;font-size:15px}
+.gpick{display:grid;grid-template-columns:repeat(9,1fr);gap:3px}
+.gpick button{border:1.5px solid var(--line);background:#fff;border-radius:7px;height:38px;font-weight:800;font-size:14px;padding:0}
+.gpick button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.rule{border-radius:10px;padding:10px 12px;border:1.5px solid var(--line);background:var(--paper)}
+.rule .rn{font-weight:900;font-size:16px}
+.rule .rc{font-size:12.5px;color:var(--mute)}
+.rule .rs{font-size:13.5px;font-weight:800;margin-top:2px}
+.rule.ok{background:var(--teal-soft);border-color:var(--teal)}
+.rule.ok .rs{color:var(--teal)}
+.rule.no .rs{color:var(--red)}
+.calc .opt{display:flex;align-items:center;gap:8px;font-size:13.5px;margin-top:10px;color:var(--ink2)}
+.calc .opt input{width:20px;height:20px;accent-color:var(--ink)}
+
+/* tabs */
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:10px 0}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1.5px solid var(--ink);background:var(--card);border-radius:10px;padding:9px 13px;font-weight:800;font-size:14px;min-height:42px}
+.tabs button.on{background:var(--ink);color:#fff}
+.tabpane{background:var(--card);border-radius:14px;border:1.5px solid var(--ink);padding:16px;min-height:120px}
+.tabpane .goalT{font-size:12px;font-weight:900;color:var(--red);letter-spacing:.06em}
+.tabpane .goalV{font-family:var(--serif);font-size:22px;font-weight:900;margin:2px 0 8px}
+
+/* checklist */
+.check{background:var(--card);border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;margin:16px 0}
+.check-head{display:flex;align-items:center;gap:14px;padding:16px;background:var(--ink);color:#fff}
+.ring{width:72px;height:72px;flex:none}
+.check-head b{font-size:17px}
+.check-head small{display:block;font-size:12.5px;opacity:.75}
+.check ul{list-style:none}
+.check li{border-top:1px solid var(--line)}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;cursor:pointer;font-size:15.5px}
+.check input{appearance:none;-webkit-appearance:none;width:24px;height:24px;border:2px solid var(--ink);border-radius:6px;flex:none;margin-top:1px;display:grid;place-items:center;background:#fff}
+.check input:checked{background:var(--teal);border-color:var(--teal)}
+.check input:checked::after{content:"✓";color:#fff;font-weight:900;font-size:15px}
+.check input:checked+span{color:var(--mute);text-decoration:line-through}
+.check-foot{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--line);background:var(--paper)}
+.check-foot button{flex:1;min-height:44px;border-radius:10px;border:1.5px solid var(--ink);background:#fff;font-weight:800;font-size:14px}
+
+/* series */
+.series{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin:0 -18px;padding-left:18px;scrollbar-width:none}
+.series::-webkit-scrollbar{display:none}
+.sc-card{flex:none;width:78%;max-width:300px;scroll-snap-align:start;border-radius:16px;padding:18px;color:#fff;position:relative;min-height:250px;display:flex;flex-direction:column}
+.sc-card .ep{font-size:12px;font-weight:900;letter-spacing:.1em;opacity:.8}
+.sc-card .hn{font-family:var(--serif);font-size:44px;font-weight:900;line-height:1;margin:14px 0 2px;letter-spacing:-.04em}
+.sc-card .hl{font-size:12.5px;opacity:.85}
+.sc-card .tt{font-size:19px;font-weight:900;margin:16px 0 6px;line-height:1.3}
+.sc-card .ds{font-size:13.5px;opacity:.9;line-height:1.55}
+.sc-card .ai{margin-top:auto;padding-top:12px;font-size:12px;font-weight:800;border-top:1px solid rgba(255,255,255,.3)}
+
+/* accordion */
+details.acc{border:1.5px solid var(--ink);border-radius:12px;background:var(--card);margin:12px 0;overflow:hidden}
+details.acc summary{list-style:none;padding:14px 16px;font-weight:800;font-size:15.5px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary::after{content:"+";font-size:22px;font-weight:700;color:var(--red);transition:transform .2s}
+details.acc[open] summary::after{transform:rotate(45deg)}
+details.acc .in{padding:0 16px 14px}
+.fix{border-top:1px solid var(--line);padding:11px 0;font-size:14.5px}
+.fix .x{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--red)}
+.fix .o{font-weight:700;margin-top:3px}
+.fix .o::before{content:"→ ";color:var(--teal);font-weight:900}
+
+/* lessons */
+.lessons{counter-reset:l;margin:16px 0}
+.lesson{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:16px 0;border-top:1.5px solid var(--ink);align-items:start}
+.lesson:last-child{border-bottom:1.5px solid var(--ink)}
+.lesson .ln{font-family:var(--serif);font-size:42px;font-weight:900;line-height:.9;color:var(--red)}
+.lesson b{font-size:19px;display:block;line-height:1.35}
+.lesson span{font-size:15px;color:var(--ink2)}
+
+.teacher{background:repeating-linear-gradient(45deg,var(--paper2) 0 10px,var(--paper) 10px 20px);border:1.5px dashed var(--ink2);border-radius:16px;padding:16px;margin:16px 0}
+.badge{display:inline-block;font-size:11.5px;font-weight:900;padding:3px 9px;border-radius:999px;background:var(--ink);color:#fff;letter-spacing:.05em}
+
+.dday{display:flex;align-items:baseline;gap:8px;font-family:var(--serif);font-weight:900}
+footer{margin-top:50px;background:var(--ink);color:#e9e6de;padding:30px 0 calc(40px + env(safe-area-inset-bottom));font-size:13.5px}
+footer h5{font-size:14px;color:#fff;margin:14px 0 6px}
+footer li{margin:4px 0 4px 18px}
+footer a{color:var(--mark)}
+.totop{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;border:0;font-size:20px;font-weight:900;box-shadow:0 4px 14px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.totop.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;transition:.25s;z-index:50;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%)}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+@media (min-width:700px){body{font-size:17px}.stats{grid-template-columns:repeat(4,1fr)}}
+@media print{.toc,.totop,.hero-cta,.check-foot,.ctrl{display:none!important}body{background:#fff}.panel,.calc{box-shadow:none}.reveal{opacity:1;transform:none}details.acc{display:block}details.acc .in{display:block}}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <div class="mast"><span>창원경일고 <b>진로진학부</b> 데이터 리포트</span><span>VOL. 2027</span></div>
+    <div class="mast2"><span>2027 수능 채점 결과 분석</span><span>평가원 2026.12.10. 발표</span></div>
+    <div class="stamp" aria-hidden="true"><div><b>예비<br>고3</b>필독</div></div>
+    <span class="kicker">언론이 잘 알려주지 않는 수능 데이터의 숨은 의미</span>
+    <h1>숫자가 말하는<br><span class="r">고3 공부법</span><br>12가지</h1>
+    <p class="lede">등급컷만 보면 놓치는 것이 있습니다. 평가원이 공개한 점수별 인원 자료를 한 줄씩 읽으면, <strong>작은 점수 차이가 얼마나 큰 결과를 만드는지</strong> 보입니다.</p>
+
+    <div class="bignum">
+      <span class="n num" id="heroNum">0</span><span class="u">명</span>
+      <span class="c">2027 수능 수학에서 <strong>표준점수 115점 한 점</strong>에 모인 학생 수</span>
+    </div>
+    <div class="crowd" id="crowd" aria-hidden="true"></div>
+    <p class="crowd-cap">점 1개 = 약 1,000명. 116점이 되면 이 학생들보다 모두 위에 섭니다.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#explorer">내 점수 위치 찾아보기 ↓</a>
+      <a class="btn ghost" href="#p5">겨울방학 점검표</a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="목차">
+  <div class="wrap" id="tocWrap">
+    <a href="#p1">① 점수의 비밀</a>
+    <a href="#p2">② 과목별 전략</a>
+    <a href="#p3">③ 실전 전략</a>
+    <a href="#p4">④ 교사용</a>
+    <a href="#p5">⑤ 겨울방학 실천</a>
+    <a href="#p6">⑥ 핵심 교훈</a>
+  </div>
+  <div class="prog" id="prog"></div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= PART 1 ================= -->
+<section class="part" id="p1">
+  <div class="part-head"><span class="pn">1</span><small>PART 1</small><h2>점수의 비밀 — 작은 점수 차이가 만드는 큰 변화</h2></div>
+
+  <article class="story reveal" id="s01">
+    <span class="sno">01</span>
+    <h3>수학 중위권에서는 1점도 크다</h3>
+    <p>수학에서 같은 점수를 받은 학생(동점자)이 <span class="mk">가장 많이 몰린 곳은 최상위권이 아니라 3~4등급</span>이었습니다. 수학 115점에 24,842명, 118점에 24,020명. 1등급컷 127점은 9,012명입니다.</p>
+
+    <!-- signature explorer -->
+    <div class="explorer" id="explorer">
+      <div class="ex-top">
+        <span class="tag">● 직접 해보기</span>
+        <div class="seg" role="tablist" aria-label="과목 선택">
+          <button class="on" data-sub="math" role="tab" aria-selected="true">수학</button>
+          <button data-sub="kor" role="tab" aria-selected="false">국어</button>
+        </div>
+      </div>
+      <p class="ex-title">내 표준점수는 전국 몇 등?</p>
+      <p class="ex-sub">막대를 누르거나 슬라이더를 움직여 보세요. 막대 높이 = 그 점수를 받은 학생 수</p>
+      <div class="hist" id="hist" aria-hidden="true"></div>
+      <div class="hist-ax"><span id="axMin">59</span><span>← 낮은 점수 · 높은 점수 →</span><span id="axMax">139</span></div>
+      <div class="legend"><span><i style="background:#F0A08F"></i>1등급</span><span><i style="background:#E9C46A"></i>2등급</span><span><i style="background:#8FD3C3"></i>3등급</span><span><i style="background:#9DB8E6"></i>4등급</span><span><i style="background:rgba(255,255,255,.28)"></i>5등급 이하</span></div>
+      <div class="ctrl">
+        <button id="minus" aria-label="점수 내리기">−</button>
+        <input type="range" id="slider" min="0" max="10" step="1" aria-label="표준점수 선택">
+        <button id="plus" aria-label="점수 올리기">+</button>
+      </div>
+      <div class="score-big"><span class="s num" id="exScore">115</span><span>점</span><span class="g" id="exGrade">4등급</span></div>
+      <div class="ex-grid">
+        <div><small>이 점수 동점자</small><b class="num" id="exTie">-</b></div>
+        <div><small>동점자 포함 상위</small><b class="num" id="exPct">-</b></div>
+        <div style="grid-column:span 2"><small>전국 석차 범위(해당 영역 응시자 기준)</small><b class="num" id="exRank">-</b></div>
+      </div>
+      <div class="ex-msg" id="exMsg">-</div>
+      <p class="ex-foot">출처: 평가원 별첨4 표준점수 도수분포. 표준점수 1점 ≠ 원점수 1점(문제 1개). 다음 수능의 분포는 달라질 수 있습니다.</p>
+    </div>
+
+    <div class="panel">
+      <h4>115점 → 116점, 무엇이 달라질까? <span>수학</span></h4>
+      <div class="stats" style="grid-template-columns:1fr 1fr">
+        <div class="stat"><div class="v num">154,762<small>명</small></div><div class="l">115점 이상 · 상위 33.19%</div></div>
+        <div class="stat teal"><div class="v num">129,920<small>명</small></div><div class="l">116점 이상 · 상위 27.86%</div></div>
+      </div>
+      <p style="font-size:15px">차이 <strong class="num">24,842명</strong> → 누적 상위 비율 <strong>약 5.33%p 개선</strong></p>
+      <p class="note">표준점수 1점이 원점수 1점이나 문제 1개와 같은 것은 아닙니다. 2028 수능에서 같은 점수대에 학생이 몰린다는 뜻도 아닙니다.</p>
+    </div>
+
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><ul>
+      <li>3~4등급이라고 성적 향상을 포기하지 않는다.</li>
+      <li>어려운 문제보다 풀 수 있는 문제를 확실히 맞히는 연습을 한다.</li>
+      <li>계산 실수, 조건 누락, 시간 부족으로 잃은 점수를 관리한다.</li>
+      <li>기본·중간 난도 문제의 정답률을 높이는 데 집중한다.</li>
+    </ul></div>
+    <p class="quote">중위권 학생에게 작은 성적 향상은 결코 작은 변화가 아니다.</p>
+  </article>
+
+  <article class="story reveal" id="s02">
+    <span class="sno">02</span>
+    <h3>1등급 학생 중 상당수가 등급컷에 ‘걸쳐’ 있다</h3>
+    <p>등급컷 점수를 딱 받은 학생이 1등급 안에서 차지하는 비율입니다. 빨간 부분은 <strong>표준점수가 한 점만 낮았어도 2등급</strong>이었을 학생들입니다.</p>
+    <div class="panel">
+      <h4>1등급 학생 중 등급컷 동점자 비율 <span>2027 수능</span></h4>
+      <p style="font-weight:800;font-size:14.5px;margin-top:4px">수학 1등급 25,586명 중 127점 9,012명</p>
+      <div class="stack"><div style="flex:9012;background:var(--red)">35.2%</div><div style="flex:16574;background:var(--ink)">128점 이상 64.8%</div></div>
+      <p style="font-weight:800;font-size:14.5px;margin-top:12px">국어 1등급 23,019명 중 130점 4,969명</p>
+      <div class="stack"><div style="flex:4969;background:var(--red)">21.6%</div><div style="flex:18050;background:var(--ink)">131점 이상 78.4%</div></div>
+      <p class="src">평가원 등급별 인원 및 도수분포 기준</p>
+    </div>
+    <p>목표 등급을 <strong>간신히</strong> 받는 것과 <strong>안정적으로</strong> 받는 것은 다릅니다.</p>
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><p>목표가 2등급이라면 2등급컷 도달에 만족하지 말고, 여러 번의 모의고사에서 <strong>여유 있게 2등급을 유지</strong>하는 수준까지 올리자. 수능 최저가 필요한 학생일수록 ‘안정성’이 중요합니다.</p></div>
+  </article>
+
+  <article class="story reveal" id="s03">
+    <span class="sno">03</span>
+    <h3>같은 1등급이어도 경쟁력은 다르다</h3>
+    <div class="panel">
+      <h4>1등급 안의 점수 폭 <span>표준점수</span></h4>
+      <p style="font-weight:800;font-size:14px">국어 · 폭 9점</p>
+      <div class="range" id="rgK"></div>
+      <p style="font-weight:800;font-size:14px;margin-top:6px">수학 · 폭 12점</p>
+      <div class="range" id="rgM"></div>
+      <div class="stats" style="grid-template-columns:1fr 1fr;margin-top:14px">
+        <div class="stat"><div class="v num">208<small>명</small></div><div class="l">국어 최고 표준점수(139점) 인원</div></div>
+        <div class="stat red"><div class="v num">605<small>명</small></div><div class="l">수학 최고 표준점수(139점) 인원</div></div>
+      </div>
+    </div>
+    <p>수능 최저에서는 같은 1등급으로 인정되지만, 정시에서는 표준점수·백분위·대학별 환산점수에 따라 경쟁력이 달라집니다.</p>
+    <p class="note">208명과 605명은 <strong>최고 표준점수 취득자 수</strong>이며, 원점수 만점자 수와 반드시 같지는 않습니다.</p>
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><p>상위권은 1등급을 최종 목표로 삼지 말고, <strong>1등급 안에서의 상대적 위치</strong>를 계속 끌어올리자.</p></div>
+  </article>
+
+  <article class="story reveal" id="s04">
+    <span class="sno">04</span>
+    <h3>등급이 그대로라고 성적이 그대로인 것은 아니다</h3>
+    <div class="twin">
+      <div><div class="h">국어 3등급</div><div class="big num">118~124</div><div class="sm">55,500명</div></div>
+      <div><div class="h">수학 3등급</div><div class="big num">118~122</div><div class="sm">60,649명</div></div>
+    </div>
+    <div class="panel">
+      <h4>수학 3등급 내부의 변화 <span>동점자 포함 상위 비율</span></h4>
+      <div class="hbar">
+        <div class="row"><span>118점</span><div class="track"><div class="fill" data-w="24.81"></div></div><span class="v">24.81%</span></div>
+        <div class="row teal"><span>122점</span><div class="track"><div class="fill" data-w="12.56"></div></div><span class="v">12.56%</span></div>
+      </div>
+      <p style="font-size:15px;margin-top:8px">둘 다 3등급이지만, 누적 인원 차이는 <strong class="num" style="color:var(--red);font-size:20px">57,131명</strong></p>
+      <p class="src">막대가 짧을수록 앞쪽(상위)에 있다는 뜻</p>
+    </div>
+    <p>“성적이 안 오른다”고 느끼는 학생에게 특히 보여 주고 싶은 자료입니다. 등급 숫자는 같아도 위치는 크게 바뀌고 있을 수 있습니다.</p>
+    <div class="todo"><b class="t">예비 고3 실천 전략 · 모의고사 후 세 가지를 함께 기록</b>
+      <table class="tbl" style="background:transparent">
+        <tr><th>관리 항목</th><th>확인할 내용</th></tr>
+        <tr><td><strong>등급</strong></td><td>목표 등급에 도달했는가?</td></tr>
+        <tr><td><strong>백분위</strong></td><td>응시 집단 안의 상대적 위치가 나아졌는가?</td></tr>
+        <tr><td><strong>오답 유형</strong></td><td>실수하거나 몰라서 틀린 문제가 줄었는가?</td></tr>
+      </table>
+      <p style="font-size:13.5px;color:var(--ink2)">시험마다 응시 집단과 난이도가 달라 백분위 상승만으로 학습 효과를 단정할 수는 없습니다. 여러 시험의 변화 추이를 함께 보세요.</p>
+    </div>
+  </article>
+
+  <article class="story reveal" id="s05">
+    <span class="sno">05</span>
+    <h3>같은 130점, 같은 1등급도 전국 위치는 다르다</h3>
+    <div class="twin">
+      <div><div class="h">국어 130점 · 1등급</div><div class="big num">4.75%</div><div class="sm">동점자 포함 상위<br>석차 <strong class="num">18,051~23,019위</strong></div><div class="dotbar"><i style="width:47.5%"></i></div></div>
+      <div><div class="h">수학 130점 · 1등급</div><div class="big num" style="color:var(--red)">2.79%</div><div class="sm">동점자 포함 상위<br>석차 <strong class="num">6,711~13,012위</strong></div><div class="dotbar"><i style="width:27.9%"></i></div></div>
+    </div>
+    <p class="note">각 영역 응시 집단 기준 석차이며, 국·수·탐 합산 전국 석차가 아닙니다. 막대는 상위 10% 구간 안에서의 위치입니다.</p>
+    <p>내 강점 과목을 판단할 때 <strong>등급만 비교하면 안 되는 이유</strong>입니다. 평소에도 등급·표준점수·백분위를 함께 읽는 습관을 들이세요. 정시 지원에서는 대학별 반영비율과 환산 방식까지 확인해야 합니다.</p>
+  </article>
+</section>
+
+<!-- ================= PART 2 ================= -->
+<section class="part" id="p2">
+  <div class="part-head"><span class="pn">2</span><small>PART 2</small><h2>과목별 전략 — 절대 소홀히 하면 안 되는 과목</h2></div>
+
+  <article class="story reveal" id="s06">
+    <span class="sno">06</span>
+    <h3>영어 절대평가, 결코 만만하지 않다</h3>
+    <div class="panel">
+      <h4>2027 수능 영어 등급 분포 <span>응시자 481,630명</span></h4>
+      <div class="stack" id="engStack"></div>
+      <div class="stack-leg" id="engLeg"></div>
+      <div class="stats" style="grid-template-columns:1fr 1fr;margin-top:14px">
+        <div class="stat teal"><div class="v num">30.36<small>%</small></div><div class="l">1~2등급 (80점 이상)</div></div>
+        <div class="stat red"><div class="v num">42.12<small>%</small></div><div class="l">4등급 이하 (70점 미만)</div></div>
+      </div>
+    </div>
+    <p>2등급 이내는 <strong>10명 중 약 3명</strong>, 4등급 이하는 <strong>10명 중 4명 이상</strong>입니다. 영어를 안정적으로 확보하면 대학별 조건에 따라 수능 최저 충족과 정시 지원에 도움이 됩니다.</p>
+    <div class="panel">
+      <h4>내 현재 영어 등급은? <span>눌러서 목표 확인</span></h4>
+      <div class="picker" id="engPick"></div>
+      <div class="goal" id="engGoal"></div>
+      <p class="src">목표 점수는 평가원 기준이 아닌 학습 지도 차원의 권장 목표입니다.</p>
+    </div>
+    <p class="quote">영어는 시간이 남으면 하는 과목이 아니라, 매일 시간을 확보해야 하는 과목이다.</p>
+  </article>
+
+  <article class="story reveal" id="s07">
+    <span class="sno">07</span>
+    <h3>한국사, 생각보다 많은 학생이 놓친다</h3>
+    <div class="panel">
+      <h4>2027 수능 한국사 성적 분포 <span>필수 응시 488,134명</span></h4>
+      <div class="donut-wrap">
+        <svg viewBox="0 0 42 42" width="150" height="150" role="img" aria-label="한국사 1~3등급 49.10%, 4등급 14.02%, 5~9등급 36.88%">
+          <circle cx="21" cy="21" r="15.915" fill="none" stroke="#E6DDCC" stroke-width="7"/>
+          <circle cx="21" cy="21" r="15.915" fill="none" stroke="#1E7568" stroke-width="7" stroke-dasharray="49.10 50.90" stroke-dashoffset="25"/>
+          <circle cx="21" cy="21" r="15.915" fill="none" stroke="#E9C46A" stroke-width="7" stroke-dasharray="14.02 85.98" stroke-dashoffset="-24.10"/>
+          <circle cx="21" cy="21" r="15.915" fill="none" stroke="#D9442B" stroke-width="7" stroke-dasharray="36.88 63.12" stroke-dashoffset="-38.12"/>
+          <text x="21" y="20" text-anchor="middle" font-size="5.2" font-weight="900" fill="#17213A">50.9%</text>
+          <text x="21" y="25.5" text-anchor="middle" font-size="2.6" fill="#6F7686">3등급 미달</text>
+        </svg>
+        <div class="dl">
+          <div><span><i style="background:#1E7568"></i>1~3등급 (30점 이상)</span><b class="num">49.10%</b></div>
+          <div><span><i style="background:#E9C46A"></i>4등급 (25~29점)</span><b class="num">14.02%</b></div>
+          <div><span><i style="background:#D9442B"></i>5~9등급 (25점 미만)</span><b class="num">36.88%</b></div>
+        </div>
+      </div>
+    </div>
+    <p>필수 과목인데도 <span class="mk">절반 이상이 3등급에 도달하지 못했습니다.</span> 대학에 따라 한국사 등급을 수능 최저 조건, 가산점 또는 감점에 활용할 수 있습니다.</p>
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><ul>
+      <li>한국사를 수능 직전까지 미루지 않는다.</li>
+      <li>겨울방학부터 시대별 핵심 흐름을 정리한다.</li>
+      <li>목표 대학의 한국사 반영 기준을 확인한다.</li>
+      <li>다른 과목에 집중하더라도 한국사 시간을 주기적으로 확보한다.</li>
+    </ul></div>
+  </article>
+
+  <article class="story reveal" id="s08">
+    <span class="sno">08</span>
+    <h3>2028 수능에서는 취약 과목을 피하기 어려워진다</h3>
+    <div class="panel">
+      <h4>마지막 선택형 수능의 탐구 선택 변화 <span>전체 수능 응시자 대비 비율</span></h4>
+      <div id="tamgu"></div>
+      <p class="src">출처: 평가원 별첨1 응시자 현황</p>
+    </div>
+    <p>2027 수능에서 <strong>미적분 응시자 중 33.88%</strong>가 사회탐구만 응시했습니다. 과목을 골라 약점을 피하는 전략이 가능했던 마지막 해입니다.</p>
+    <div class="flip">
+      <div class="era old"><div class="yr">~ 2027학년도</div><div class="nm">선택형 수능</div>
+        <dl><dt>수학</dt><dd>공통 + 확통·미적분·기하 중 택1</dd><dt>탐구</dt><dd>사회·과학탐구 중 최대 2과목 선택</dd></dl></div>
+      <div class="arrow">▼ 예비 고3부터 ▼</div>
+      <div class="era new"><div class="yr">2028학년도 ~</div><div class="nm">통합형 수능</div>
+        <dl><dt>수학</dt><dd>대수 · 미적분Ⅰ · 확률과 통계 (선택 없음)</dd><dt>탐구</dt><dd>사회·과학탐구 응시자는 통합사회 + 통합과학 모두 응시</dd></dl></div>
+    </div>
+    <p class="src">교육부 2028학년도 대학수학능력시험 시행 안내 기준</p>
+    <div class="panel">
+      <h4>나는 어떤 유형? <span>눌러서 전략 보기</span></h4>
+      <div class="tabs" id="typeTabs"></div>
+      <div class="tabpane" id="typePane"></div>
+    </div>
+    <p class="note">대학별로 수능 최저에 탐구 한 과목만 반영하는 경우도 있으므로, 모든 과목에 같은 시간을 투자해야 한다는 뜻은 아닙니다.</p>
+    <p class="quote">2028 수능은 약한 과목을 피하는 전략보다 보완하는 전략이 중요하다.</p>
+  </article>
+
+  <article class="story reveal" id="s09">
+    <span class="sno">09</span>
+    <h3>통합사회·통합과학, 한 문제의 무게를 알자</h3>
+    <p>2027 수능 생활과 윤리는 상대평가를 이해하기 좋은 사례입니다. <strong>표준점수 63점과 61점, 2점 차이로 1등급과 3등급</strong>이 갈렸습니다.</p>
+    <div class="panel">
+      <h4>생활과 윤리의 등급 경계 <span>점수별 인원</span></h4>
+      <div class="steps" id="steps"></div>
+      <div class="stats" style="grid-template-columns:1fr 1fr">
+        <div class="stat"><div class="v num">10.66<small>%</small></div><div class="l">1등급 비율</div></div>
+        <div class="stat red"><div class="v num">0.68<small>%</small></div><div class="l">2등급 비율 (62점 1,562명뿐)</div></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>2028 통합사회·통합과학은 이렇게 바뀐다</h4>
+      <div class="tscroll"><table class="tbl">
+        <tr><th>구분</th><th>기존 탐구</th><th>2028 통합사회·과학</th></tr>
+        <tr><td>문항 수</td><td>20문항</td><td><strong>25문항</strong></td></tr>
+        <tr><td>시험시간</td><td>30분</td><td><strong>40분</strong></td></tr>
+        <tr><td>과목별 총점</td><td>50점</td><td>50점</td></tr>
+        <tr><td>문항별 배점</td><td>2·3점</td><td><strong>1.5·2·2.5점</strong></td></tr>
+      </table></div>
+    </div>
+    <p>2028에도 동점자가 등급 경계에 몰릴 가능성은 있습니다. 다만 생활과 윤리와 같은 분포가 다시 나타날지는 <strong>알 수 없습니다</strong>.</p>
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><p>통합사회·통합과학을 단순 암기 과목으로 보지 말고 <strong>개념 이해 → 자료 해석 → 조건 확인 → 시간 관리</strong>까지 종합적으로 준비하자.</p></div>
+  </article>
+
+  <article class="story reveal" id="s10">
+    <span class="sno">10</span>
+    <h3>제2외국어·한문, 무조건 유리한 과목은 없다</h3>
+    <p>2028에도 선택과목 체제가 유지되는 영역이라 참고할 가치가 있습니다.</p>
+    <div class="panel">
+      <h4>과목별 1등급 비율 <span>절대평가 · 45점 이상</span></h4>
+      <div class="hbar lang" id="langBars"></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v num">5,690<small>명</small></div><div class="l">아랍어Ⅰ 응시 (전년 3,985명)</div></div>
+      <div class="stat red"><div class="v num">39<small>명</small></div><div class="l">아랍어Ⅰ 1등급 (0.69%)</div></div>
+      <div class="stat red"><div class="v num">62.00<small>%</small></div><div class="l">아랍어Ⅰ 6~7등급 비율</div></div>
+      <div class="stat"><div class="v num">45<small>점↑</small></div><div class="l">1등급 기준 (50점 만점)</div></div>
+    </div>
+    <p>절대평가에서는 응시자가 늘어난다고 해서 내가 높은 등급을 받기 쉬워지지 않습니다.</p>
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><p>목표 대학이 제2외국어·한문을 <strong>실제로 반영하는지 먼저 확인</strong>하고, 필요하면 자신의 학습 경험과 준비 수준을 기준으로 고르자. 응시 필요가 없다면 주요 영역에 집중하는 것이 효율적일 수 있습니다.</p></div>
+  </article>
+</section>
+
+<!-- ================= PART 3 ================= -->
+<section class="part" id="p3">
+  <div class="part-head"><span class="pn">3</span><small>PART 3</small><h2>수능 경쟁 구조와 실전 전략</h2></div>
+
+  <article class="story reveal" id="s11">
+    <span class="sno">11</span>
+    <h3>모의평가 성적이 실제 수능을 보장하지 않는다</h3>
+    <div class="panel">
+      <h4>모의평가 vs 실제 수능 응시자 <span>2027학년도</span></h4>
+      <div class="hbar">
+        <div class="row"><span>6월 모평</span><div class="track"><div class="fill" data-w="84.26"></div></div><span class="v num">411,302</span></div>
+        <div class="row"><span>9월 모평</span><div class="track"><div class="fill" data-w="81.15"></div></div><span class="v num">396,118</span></div>
+        <div class="row hot"><span>실제 수능</span><div class="track"><div class="fill" data-w="100"></div></div><span class="v num">488,134</span></div>
+      </div>
+      <div class="stats" style="grid-template-columns:1fr 1fr">
+        <div class="stat red"><div class="v num">+92,016<small>명</small></div><div class="l">9월 모평 대비 순증</div></div>
+        <div class="stat red"><div class="v num">23.23<small>%</small></div><div class="l">응시자 증가율 (92,016 ÷ 396,118)</div></div>
+      </div>
+      <p style="font-weight:800;font-size:14px;margin-top:10px">실제 수능 응시 집단 구성</p>
+      <div class="stack"><div style="flex:64.45;background:var(--teal)">재학생 64.45%</div><div style="flex:35.55;background:var(--ink)">졸업생 등 35.55%</div></div>
+      <div class="stack-leg"><span>재학생 314,602명</span><span>졸업생·검정고시 등 173,532명</span></div>
+    </div>
+    <p class="note">늘어난 92,016명이 모두 새로 들어온 학생이라는 뜻은 아니며, 대부분 N수생이라고 단정할 수도 없습니다. “모평 성적이 수능보다 후하다”는 주장도 확인할 수 없습니다. <strong>확실한 것은 시험마다 응시 집단이 달라진다는 사실</strong>입니다.</p>
+    <div class="panel">
+      <h4>영역별 미응시자도 있다</h4>
+      <div class="tscroll"><table class="tbl">
+        <tr><th>영역</th><th class="r">실제 응시자</th><th class="r">미응시자</th></tr>
+        <tr><td>국어</td><td class="r num">485,024</td><td class="r num">3,110</td></tr>
+        <tr class="hl"><td>수학</td><td class="r num">466,277</td><td class="r num">21,857</td></tr>
+        <tr><td>영어</td><td class="r num">481,630</td><td class="r num">6,504</td></tr>
+        <tr><td>탐구 전체</td><td class="r num">470,409</td><td class="r num">17,725</td></tr>
+      </table></div>
+      <p style="font-size:14px">수학은 전체 수능 응시자의 <strong>4.48%</strong>가 응시하지 않았습니다. 영역마다 경쟁 상대가 조금씩 다릅니다. 미응시 이유나 학업 수준은 이 자료로 확인할 수 없습니다.</p>
+    </div>
+    <div class="todo"><b class="t">예비 고3 실천 전략</b><ul>
+      <li>한 번의 모의고사에 지나치게 기뻐하거나 실망하지 않는다.</li>
+      <li>최근 3회 정도의 성적 추이를 함께 관리한다.</li>
+      <li>목표 등급을 여러 시험에서 안정적으로 확보한다.</li>
+      <li>시간 관리와 실전 시험 연습을 병행한다.</li>
+    </ul></div>
+  </article>
+
+  <article class="story reveal" id="s12">
+    <span class="sno">12</span>
+    <h3>수능 최저는 미리 설계해야 한다</h3>
+    <div class="panel">
+      <h4>2027 주요 영역 누적 등급 비율 <span>상위 몇 %까지?</span></h4>
+      <div id="cumBars"></div>
+      <p class="src">영어는 절대평가라 국어·수학과 평가 방식이 다릅니다. 과목별 학습 난이도로 직접 비교할 수는 없습니다.</p>
+    </div>
+    <p>“모든 과목 1등급”이 아니라, <strong>목표 대학의 최저 기준에 맞춘 등급 조합</strong>을 설계하면 공부할 곳이 선명해집니다.</p>
+
+    <div class="calc" id="calc">
+      <h4 style="font-size:17px;font-weight:900;margin-bottom:2px">나의 수능 최저 시뮬레이터</h4>
+      <p style="font-size:13.5px;color:var(--mute);margin-bottom:6px">과목별 예상 등급을 눌러 보세요. 가장 유리한 조합을 자동으로 찾습니다.</p>
+      <div id="calcRows"></div>
+      <label class="opt"><input type="checkbox" id="noMath"> 수학을 제외하고 계산 (일부 대학·전형 유형)</label>
+      <div class="rules" id="rules"></div>
+      <p class="src" style="margin-top:10px">일반적인 등급합 계산 예시입니다. 실제 대학별 필수 영역, 통합사회·통합과학 반영 방법, 한국사 조건은 반드시 따로 확인하세요.</p>
+    </div>
+    <div class="todo"><b class="t">학습 목표는 구체적으로</b><p>✗ “겨울방학에 열심히 공부하겠다”<br>✓ “영어를 3등급 → 2등급, 수학을 4등급 → 3등급으로 올리겠다”</p></div>
+  </article>
+</section>
+
+<!-- ================= PART 4 ================= -->
+<section class="part" id="p4">
+  <div class="part-head"><span class="pn">4</span><small>PART 4</small><h2>교사·관리자가 참고할 추가 분석</h2></div>
+  <article class="story reveal">
+    <span class="sno">13</span>
+    <h3>전국 남학생의 수학 성적 분포</h3>
+    <div class="teacher">
+      <span class="badge">교내 진학지도 참고용</span>
+      <p style="margin-top:10px;font-size:15px">학생·학부모 공개 자료보다는 교내 분석용으로 가치가 있습니다.</p>
+      <p style="font-weight:800;font-size:14px;margin-top:12px">1등급 학생의 남녀 구성</p>
+      <p style="font-size:13px;margin-top:6px">국어 1등급</p>
+      <div class="stack"><div style="flex:55.93;background:var(--blue)">남 55.93%</div><div style="flex:44.07;background:var(--red)">여 44.07%</div></div>
+      <p style="font-size:13px;margin-top:6px">수학 1등급</p>
+      <div class="stack"><div style="flex:74.93;background:var(--blue)">남 74.93%</div><div style="flex:25.07;background:var(--red)">여 25.07%</div></div>
+      <p style="margin-top:14px;font-size:15px">더 의미 있는 것은 <strong>성별 응시 집단 안에서 1등급을 받은 비율</strong>입니다.</p>
+      <div class="tscroll"><table class="tbl">
+        <tr><th>영역</th><th class="r">전체</th><th class="r">남학생 중</th><th class="r">여학생 중</th></tr>
+        <tr><td>국어</td><td class="r">4.75%</td><td class="r">5.16%</td><td class="r">4.31%</td></tr>
+        <tr class="hl"><td>수학</td><td class="r">5.49%</td><td class="r"><strong>7.86%</strong></td><td class="r">2.88%</td></tr>
+      </table></div>
+      <p class="src">계산: 수학 남학생 1등급 19,171명 ÷ 남학생 응시자 243,875명 × 100 ≈ 7.86% (평가원 별첨4 성별 도수분포)</p>
+      <p style="font-size:15px;margin-top:10px">창원경일고는 남자고등학교이므로, 본교 수능 결과를 전국 전체뿐 아니라 <strong>전국 남학생 집단과도 비교</strong>할 수 있습니다.</p>
+      <p class="note">이 자료만으로 자연계열 대학의 실제 경쟁률이나 특정 성별의 합격 가능성을 판단할 수는 없습니다. 대학별 지원자 자료가 별도로 필요합니다.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ================= PART 5 ================= -->
+<section class="part" id="p5">
+  <div class="part-head"><span class="pn">5</span><small>PART 5</small><h2>예비 고3 겨울방학 실천 가이드</h2></div>
+  <article class="story reveal">
+    <div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:4px 4px 0 var(--red)">
+      <div><small style="font-size:12.5px;font-weight:800;color:var(--mute)">2028학년도 수능 · 2027.11.18.(목)</small><div class="dday"><span style="font-size:20px">D-</span><span class="num" id="dday" style="font-size:52px;line-height:1;color:var(--red)">343</span></div></div>
+      <div style="text-align:right;font-size:13px;color:var(--ink2)">오늘 기준<br>자동 계산</div>
+    </div>
+    <h3 style="margin-top:22px">나는 어떤 학생? 성적 수준별 권장 방향</h3>
+    <div class="tabs" id="lvTabs"></div>
+    <div class="tabpane" id="lvPane"></div>
+
+    <div class="check" id="check">
+      <div class="check-head">
+        <svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="3.4"/><circle id="ringArc" cx="18" cy="18" r="15.9" fill="none" stroke="#FFD84D" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 100" transform="rotate(-90 18 18)"/><text id="ringTxt" x="18" y="21" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="900">0%</text></svg>
+        <div><b>나의 고3 준비 상태</b><small>체크하면 이 기기에 저장됩니다</small></div>
+      </div>
+      <ul id="checkList"></ul>
+      <div class="check-foot"><button id="ckCopy">결과 복사</button><button id="ckReset">초기화</button></div>
+    </div>
+    <p class="src">학습 계획 수립을 위한 자기 점검용이며, 실제 합격 가능성을 평가하는 지표가 아닙니다.</p>
+  </article>
+</section>
+
+<!-- ================= PART 6 ================= -->
+<section class="part" id="p6">
+  <div class="part-head"><span class="pn">6</span><small>PART 6</small><h2>2027 수능이 예비 고3에게 주는 교훈</h2></div>
+  <article class="story reveal">
+    <div class="lessons">
+      <div class="lesson"><span class="ln">01</span><div><b>중위권이라도 포기하지 마라.</b><span>작은 점수 향상으로도 전국 위치가 크게 달라진다.</span></div></div>
+      <div class="lesson"><span class="ln">02</span><div><b>등급컷에 만족하지 마라.</b><span>목표 등급보다 여유 있는 실력을 확보하자.</span></div></div>
+      <div class="lesson"><span class="ln">03</span><div><b>영어와 한국사를 미루지 마라.</b><span>절대평가라고 모두 높은 등급을 받는 것은 아니다.</span></div></div>
+      <div class="lesson"><span class="ln">04</span><div><b>취약 과목을 피하지 마라.</b><span>2028 통합형 수능에 맞춰 약점을 보완하자.</span></div></div>
+      <div class="lesson"><span class="ln">05</span><div><b>등급이 그대로라고 포기하지 마라.</b><span>백분위와 오답의 변화에서 자신의 성장을 발견하자.</span></div></div>
+    </div>
+
+    <h3 style="margin-top:28px">함께 보면 좋은 카드뉴스 시리즈 5편</h3>
+    <p style="font-size:14.5px">옆으로 넘겨 보세요 →</p>
+    <div class="series" id="series"></div>
+
+    <details class="acc">
+      <summary>자료 정확성 검토: 수정하거나 제외한 해석 12가지</summary>
+      <div class="in" id="fixes"></div>
+    </details>
+    <details class="acc">
+      <summary>숫자를 읽는 법: 용어 쉽게 풀기</summary>
+      <div class="in">
+        <div class="fix"><strong>원점수</strong> — 시험지에서 맞힌 문제의 배점을 더한 점수 (예: 100점 만점에 84점)</div>
+        <div class="fix"><strong>표준점수</strong> — 시험이 어려웠는지 쉬웠는지를 반영해 바꾼 점수. 국어·수학은 평균 100, 탐구는 평균 50이 되도록 맞춥니다.</div>
+        <div class="fix"><strong>백분위</strong> — 나보다 점수가 낮은 학생이 대략 몇 %인지 나타낸 값. 백분위 90이면 상위 약 10%</div>
+        <div class="fix"><strong>등급</strong> — 1~9등급. 국어·수학·탐구는 비율로(상대평가), 영어·한국사·제2외국어는 점수로(절대평가) 나눕니다.</div>
+        <div class="fix"><strong>동점자</strong> — 같은 표준점수를 받은 학생. 동점자가 많을수록 1점이 바꾸는 순위 폭이 커집니다.</div>
+        <div class="fix"><strong>수능 최저학력기준</strong> — 수시에 합격하려면 수능에서 넘어야 하는 등급 조건 (예: 국·수·영·탐 중 3개 합 7 이내)</div>
+      </div>
+    </details>
+  </article>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="font-family:var(--serif);font-size:20px;font-weight:900;color:#fff">숫자가 말하는 고3 공부법</p>
+    <p>창원경일고등학교 진로진학부 · 자료 기준일 2026. 12. 10.</p>
+    <h5>출처</h5>
+    <ul>
+      <li>한국교육과정평가원, 「2027학년도 대학수학능력시험 채점 결과」 보도자료 (2026.12.10.)</li>
+      <li>평가원 별첨1 응시자 현황 · 별첨2 등급 구분 표준점수 · 별첨3 등급 구분 점수(절대평가) · 별첨4 표준점수 도수분포</li>
+      <li>교육부, 2028학년도 대학수학능력시험 시행일·시험체제 발표 (2025.1.20., 2025.6.2.)</li>
+    </ul>
+    <h5>읽을 때 주의할 점</h5>
+    <ul>
+      <li>모든 수치는 2027학년도 수능 실제 결과이며, 2028 수능의 분포를 예측하지 않습니다.</li>
+      <li>동점자 포함 상위 비율 = 해당 점수 이상 누적 인원 ÷ 해당 영역 응시자 수.</li>
+      <li>대학별 수능 최저·반영 방법은 각 대학 2028학년도 모집요강으로 꼭 확인하세요.</li>
+    </ul>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="맨 위로">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const FREQ={"kor":[[139,131,77,208],[137,346,240,586],[136,495,325,820],[135,450,350,800],[134,2016,1425,3441],[133,2277,1744,4021],[132,1733,1374,3107],[131,2752,2315,5067],[130,2674,2295,4969],[129,3059,2645,5704],[128,3375,2996,6371],[127,3336,3020,6356],[126,4317,3988,8305],[125,3396,3247,6643],[124,3951,3719,7670],[123,3748,3494,7242],[122,3885,3737,7622],[121,4593,4225,8818],[120,3969,4005,7974],[119,4101,4100,8201],[118,3969,4004,7973],[117,4438,4410,8848],[116,4100,3999,8099],[115,4245,4188,8433],[114,4506,4387,8893],[113,4293,4360,8653],[112,4122,4025,8147],[111,4067,4147,8214],[110,4833,4909,9742],[109,4405,4299,8704],[108,4264,4144,8408],[107,4069,4078,8147],[106,3893,3991,7884],[105,4424,4506,8930],[104,3760,3829,7589],[103,3829,4056,7885],[102,4018,3918,7936],[101,3811,3748,7559],[100,3570,3632,7202],[99,3485,3647,7132],[98,3776,3914,7690],[97,3761,3804,7565],[96,3513,3506,7019],[95,3359,3440,6799],[94,3753,3985,7738],[93,3490,3427,6917],[92,3314,3407,6721],[91,3239,3429,6668],[90,3585,3689,7274],[89,3276,3227,6503],[88,3130,3087,6217],[87,3178,3185,6363],[86,3196,3245,6441],[85,3285,3327,6612],[84,3191,3060,6251],[83,3028,2894,5922],[82,3426,3156,6582],[81,2852,2839,5691],[80,2871,2649,5520],[79,2746,2689,5435],[78,2834,2728,5562],[77,2866,2641,5507],[76,2592,2379,4971],[75,2512,2332,4844],[74,2603,2423,5026],[73,2616,2241,4857],[72,2282,1974,4256],[71,2385,1963,4348],[70,2391,2049,4440],[69,2254,1812,4066],[68,2148,1655,3803],[67,1962,1545,3507],[66,2188,1638,3826],[65,1802,1283,3085],[64,1915,1299,3214],[63,1930,1352,3282],[62,3169,1996,5165],[61,1234,854,2088],[60,941,586,1527],[59,958,639,1597],[58,744,460,1204],[57,744,613,1357],[56,370,260,630],[55,285,193,478],[54,247,162,409],[53,206,150,356],[52,145,80,225],[51,107,73,180],[50,59,63,122],[49,70,42,112],[48,37,36,73],[47,26,32,58],[46,29,34,63],[45,16,12,28],[44,27,33,60],[43,74,39,113],[42,181,173,354]],"math":[[139,519,86,605],[138,27,5,32],[137,67,11,78],[136,1111,207,1318],[135,118,43,161],[134,225,35,260],[133,2419,663,3082],[132,250,100,350],[131,593,231,824],[130,4833,1469,6302],[129,461,287,748],[128,1965,849,2814],[127,6583,2429,9012],[126,2460,1546,4006],[125,2106,1207,3313],[124,8088,3905,11993],[123,6411,3717,10128],[122,2197,1321,3518],[121,11458,6891,18349],[120,6424,4238,10662],[119,2480,1620,4100],[118,13873,10147,24020],[117,4485,3022,7507],[116,3949,2789,6738],[115,13427,11415,24842],[114,2219,1490,3709],[113,4915,3825,8740],[112,11253,10271,21524],[111,1311,885,2196],[110,5220,4707,9927],[109,6951,6913,13864],[108,1146,923,2069],[107,4847,4494,9341],[106,3924,4030,7954],[105,1477,1220,2697],[104,3943,3935,7878],[103,2473,2602,5075],[102,1763,1688,3451],[101,3182,3522,6704],[100,1770,1910,3680],[99,2179,2384,4563],[98,2409,2817,5226],[97,1627,1809,3436],[96,2501,2885,5386],[95,1605,1946,3551],[94,1851,2175,4026],[93,2260,2955,5215],[92,1691,2128,3819],[91,1782,2220,4002],[90,1922,2409,4331],[89,1920,2539,4459],[88,1907,2381,4288],[87,1711,2181,3892],[86,1970,2711,4681],[85,1578,2060,3638],[84,1871,2469,4340],[83,2016,2693,4709],[82,1998,2492,4490],[81,2025,2613,4638],[80,2249,2944,5193],[79,2505,3120,5625],[78,2335,2918,5253],[77,3136,3875,7011],[76,3490,4185,7675],[75,7818,8707,16525],[74,3256,3943,7199],[73,3593,4276,7869],[72,4106,5113,9219],[71,3455,4209,7664],[70,2707,3339,6046],[69,4081,5382,9463],[68,1915,2286,4201],[67,2932,3497,6429],[66,3469,4435,7904],[65,809,931,1740],[64,773,956,1729],[63,566,718,1284],[62,412,451,863],[61,164,211,375],[60,73,72,145],[59,285,319,604]]};
+const CUTS={math:[127,123,118,112,96,78,72,67],kor:[130,125,118,108,95,83,72,63]};
+const TOTAL={math:466277,kor:485024};
+const fmt=n=>n.toLocaleString('ko-KR');
+const $=s=>document.querySelector(s);
+const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1800);}
+function gradeOf(sub,s){const c=CUTS[sub];for(let i=0;i<c.length;i++){if(s>=c[i])return i+1;}return 9;}
+
+/* HERO */
+(function(){
+  const crowd=$('#crowd');const N=50;
+  for(let i=0;i<N;i++){crowd.appendChild(document.createElement('i'));}
+  const dots=[...crowd.children];const target=25; // 24,842 ≈ 25 x 1,000
+  const el=$('#heroNum');const end=24842;
+  if(reduce){el.textContent=fmt(end);dots.slice(0,target).forEach(d=>d.classList.add('on'));return;}
+  const t0=performance.now(),dur=1300;
+  function step(t){const p=Math.min(1,(t-t0)/dur);const e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(end*e));
+    const k=Math.round(target*e);dots.forEach((d,i)=>d.classList.toggle('on',i<k));if(p<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);
+})();
+
+/* EXPLORER */
+(function(){
+  let sub='math',idx=0;
+  const hist=$('#hist'),slider=$('#slider');
+  function data(){return FREQ[sub].slice().reverse();} // ascending score: [s,m,f,t]
+  let rows=data();
+  function build(){
+    rows=data();hist.innerHTML='';
+    const mx=Math.max(...rows.map(r=>r[3]));
+    rows.forEach((r,i)=>{const d=document.createElement('div');const g=gradeOf(sub,r[0]);
+      d.style.height=Math.max(2,r[3]/mx*100)+'%';if(g<=4)d.className='g'+g;d.dataset.i=i;
+      d.title=r[0]+'점 '+fmt(r[3])+'명';hist.appendChild(d);});
+    slider.max=rows.length-1;$('#axMin').textContent=rows[0][0];$('#axMax').textContent=rows[rows.length-1][0];
+  }
+  function cumAt(i){let c=0;for(let j=i;j<rows.length;j++)c+=rows[j][3];return c;}
+  function render(){
+    const r=rows[idx],s=r[0],tie=r[3],cum=cumAt(idx),g=gradeOf(sub,s);
+    [...hist.children].forEach((d,i)=>d.classList.toggle('sel',i===idx));
+    slider.value=idx;slider.setAttribute('aria-valuetext',s+'점');
+    $('#exScore').textContent=s;$('#exGrade').textContent=g+'등급';
+    $('#exTie').textContent=fmt(tie)+'명';
+    $('#exPct').textContent=(cum/TOTAL[sub]*100).toFixed(2)+'%';
+    $('#exRank').textContent=fmt(cum-tie+1)+' ~ '+fmt(cum)+'위';
+    let msg;
+    if(idx<rows.length-1){const nx=rows[idx+1][0];const ncum=cumAt(idx+1);const gap=cum/TOTAL[sub]*100-ncum/TOTAL[sub]*100;
+      msg=`${s}점 → ${nx}점이 되면 동점자 ${fmt(tie)}명 위로 올라섭니다. 상위 비율 약 ${gap.toFixed(2)}%p 개선`;
+      const ng=gradeOf(sub,nx);if(ng<g)msg+=` · ${ng}등급 진입!`;}
+    else msg=`최고 표준점수입니다. 이 점수를 받은 학생은 ${fmt(tie)}명이었습니다.`;
+    $('#exMsg').textContent=msg;
+  }
+  function setIdx(i){idx=Math.max(0,Math.min(rows.length-1,i));render();}
+  function selScore(s){const i=rows.findIndex(r=>r[0]===s);setIdx(i<0?Math.floor(rows.length/2):i);}
+  hist.addEventListener('click',e=>{const d=e.target.closest('div[data-i]');if(d)setIdx(+d.dataset.i);});
+  let drag=false;
+  hist.addEventListener('pointerdown',e=>{drag=true;pick(e);});
+  hist.addEventListener('pointermove',e=>{if(drag)pick(e);});
+  window.addEventListener('pointerup',()=>drag=false);
+  function pick(e){const rc=hist.getBoundingClientRect();const p=(e.clientX-rc.left)/rc.width;setIdx(Math.round(p*(rows.length-1)));}
+  slider.addEventListener('input',()=>setIdx(+slider.value));
+  $('#minus').onclick=()=>setIdx(idx-1);$('#plus').onclick=()=>setIdx(idx+1);
+  document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('.seg button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});
+    const cur=rows[idx][0];sub=b.dataset.sub;build();selScore(cur);});
+  build();selScore(115);
+})();
+
+/* RANGE (story 03) */
+function drawRange(el,lo,hi,color){
+  const min=120,max=140,p=v=>((v-min)/(max-min)*100);
+  el.innerHTML=`<div class="axis"></div><div class="seg2" style="left:${p(lo)}%;width:${p(hi)-p(lo)}%;background:${color}"></div>
+  <span class="lb" style="left:${p(lo)}%">${lo}</span><span class="lb" style="left:${p(hi)}%">${hi}</span>
+  <span class="lb2" style="left:${p(lo)}%">1등급컷</span><span class="lb2" style="left:${p(hi)}%">최고점</span>`;
+}
+drawRange($('#rgK'),130,139,'var(--ink)');drawRange($('#rgM'),127,139,'var(--red)');
+
+/* ENGLISH */
+(function(){
+  const E=[['1등급',9.76,'#1E7568'],['2등급',20.60,'#5FA596'],['3등급',27.51,'#E9C46A'],['4등급',19.70,'#E88B6C'],['5등급↓',22.42,'#D9442B']];
+  $('#engStack').innerHTML=E.map(e=>`<div style="flex:${e[1]};background:${e[2]}">${e[1]>9?e[1]+'%':''}</div>`).join('');
+  $('#engLeg').innerHTML=E.map(e=>`<span><i style="background:${e[2]}"></i>${e[0]} ${e[1]}%</span>`).join('');
+  const G={'1등급':['반복적으로 90점 이상 확보','1등급 학생도 시험마다 흔들릴 수 있어요. 매회 90점 이상이 나오는지 확인하세요.'],
+    '2등급':['85점 이상 안정적 확보','80점 근처에 걸쳐 있으면 3등급으로 떨어질 수 있어요. 여유 점수를 만드세요.'],
+    '3등급':['80점 이상, 2등급 진입','3등급은 27.51%로 가장 많은 학생이 있는 구간입니다. 한 단계 올리면 2등급 이내(상위 약 30%) 구간입니다.'],
+    '4등급':['어휘·구문 보완 → 3등급 진입','단어와 문장 구조(구문)를 먼저 잡으면 독해 속도와 정확도가 함께 오릅니다.'],
+    '5등급 이하':['필수 어휘와 기본 독해 집중','어려운 문제보다 필수 어휘를 매일 외우고, 짧은 지문을 정확히 읽는 연습부터.']};
+  const pk=$('#engPick');
+  Object.keys(G).forEach((k,i)=>{const b=document.createElement('button');b.className='chip'+(i===2?' on':'');b.textContent=k;
+    b.onclick=()=>{pk.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));show(k);};pk.appendChild(b);});
+  function show(k){$('#engGoal').innerHTML=`겨울방학 권장 목표: <b>${G[k][0]}</b><br><span style="font-size:14px;color:var(--ink2)">${G[k][1]}</span>`;}
+  show('3등급');
+})();
+
+/* TAMGU change */
+(function(){
+  const D=[['사회탐구만',57.61,66.19],['과학탐구만',21.94,13.37],['사회+과학',16.40,16.16]];
+  $('#tamgu').innerHTML=D.map(d=>`<p style="font-weight:800;font-size:14px;margin-top:8px">${d[0]}</p>
+  <div class="hbar" style="margin:2px 0"><div class="row"><span style="font-size:12.5px;color:var(--mute)">2026 수능</span><div class="track"><div class="fill" data-w="${d[1]/70*100}" style="background:#9AA0AE"></div></div><span class="v">${d[1]}%</span></div>
+  <div class="row hot"><span style="font-size:12.5px">2027 수능</span><div class="track"><div class="fill" data-w="${d[2]/70*100}"></div></div><span class="v">${d[2]}%</span></div></div>`).join('');
+})();
+
+/* TYPE TABS (08) */
+(function(){
+  const T=[['수학·과학 강점','통합사회 개념과 자료 분석 보완'],['국어·사회 강점','통합과학의 기본 원리 복습'],['확통이 약함','경우의 수·확률·통계 기초 보완'],['미적분이 약함','함수 및 미분·적분 기본 개념 정리'],['탐구 학습 부족','고1 통합사회·통합과학 교과서 복습']];
+  const tabs=$('#typeTabs'),pane=$('#typePane');
+  T.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t[0];if(!i)b.className='on';
+    b.onclick=()=>{tabs.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));show(i);};tabs.appendChild(b);});
+  function show(i){pane.innerHTML=`<div class="goalT">겨울방학 학습 전략</div><div class="goalV">${T[i][1]}</div><p style="font-size:14.5px;color:var(--ink2)">2028 수능은 선택으로 피할 수 없으니, 약한 쪽을 지금부터 조금씩 채워 두세요.</p>`;}
+  show(0);
+})();
+
+/* STEPS (09) */
+(function(){
+  const S=[[65,7256,1],[63,17115,1],[62,1562,2],[61,10373,3],[60,11210,3],[59,15937,3]];
+  const C={1:'#1E7568',2:'#E9C46A',3:'#D9442B'};const mx=17115;
+  $('#steps').innerHTML=S.map(s=>`<div class="col"><span class="cnt num">${fmt(s[1])}</span><div class="bar" style="height:${Math.max(4,s[1]/mx*100)*0.72}%;background:${C[s[2]]}"></div><span class="sc">${s[0]}점</span><span class="gd" style="background:${C[s[2]]}">${s[2]}등급</span></div>`).join('');
+})();
+
+/* LANG (10) */
+(function(){
+  const L=[['베트남어Ⅰ',10.02,569],['프랑스어Ⅰ',9.23,3293],['일본어Ⅰ',7.96,19821],['중국어Ⅰ',7.03,8237],['러시아어Ⅰ',6.44,916],['한문Ⅰ',6.05,17923],['스페인어Ⅰ',5.05,5887],['독일어Ⅰ',5.03,2726],['아랍어Ⅰ',0.69,5690]];
+  $('#langBars').innerHTML=L.map(l=>`<div class="row${l[0]==='아랍어Ⅰ'?' hot':''}"><span style="font-size:13.5px;line-height:1.2">${l[0]}<br><small style="color:var(--mute);font-size:11px">${fmt(l[2])}명</small></span><div class="track"><div class="fill" data-w="${l[1]/11*100}"></div></div><span class="v">${l[1]}%</span></div>`).join('');
+})();
+
+/* CUM BARS (12) */
+(function(){
+  // cumulative: 국어 4.75/11.63/23.07, 수학 5.49/11.80/24.81, 영어 9.76/30.36/57.87
+  const D=[['국어',[4.75,11.63,23.07]],['수학',[5.49,11.80,24.81]],['영어',[9.76,30.36,57.87]]];
+  const col=['#17213A','#1E7568','#E9C46A'];
+  $('#cumBars').innerHTML=`<div class="stack-leg" style="margin-bottom:6px"><span><i style="background:${col[0]}"></i>1등급 이내</span><span><i style="background:${col[1]}"></i>2등급 이내</span><span><i style="background:${col[2]}"></i>3등급 이내</span></div>`+
+  D.map(d=>`<div class="hbar" style="margin:6px 0"><div class="row" style="grid-template-columns:44px 1fr"><b>${d[0]}</b><div class="track" style="height:30px">
+   ${d[1].slice().reverse().map((v,i)=>`<div class="fill" data-w="${v/60*100}" style="position:absolute;left:0;top:0;background:${col[2-i]}"></div>`).join('')}
+  </div></div><div style="font-size:12.5px;color:var(--ink2);padding-left:52px">${d[1].map((v,i)=>`${i+1}등급↑ <b>${v}%</b>`).join(' · ')}</div></div>`).join('');
+})();
+
+/* CALC (12) */
+(function(){
+  const subs=[['국어',3],['수학',4],['영어',3],['탐구',3]];const state=subs.map(s=>s[1]);
+  const rowsEl=$('#calcRows');
+  subs.forEach((s,i)=>{const w=document.createElement('div');w.className='sub';
+    w.innerHTML=`<label>${s[0]}</label><div class="gpick" role="group" aria-label="${s[0]} 등급">${[1,2,3,4,5,6,7,8,9].map(g=>`<button data-g="${g}" class="${g===s[1]?'on':''}" aria-label="${s[0]} ${g}등급">${g}</button>`).join('')}</div>`;
+    w.querySelectorAll('button').forEach(b=>b.onclick=()=>{state[i]=+b.dataset.g;w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));calc();});
+    rowsEl.appendChild(w);});
+  $('#noMath').onchange=calc;
+  const R=[[2,4],[2,5],[2,6],[3,6],[3,7],[3,8],[3,9]];
+  function best(n){const ex=$('#noMath').checked;let arr=subs.map((s,i)=>({n:s[0],g:state[i]})).filter(x=>!(ex&&x.n==='수학'));
+    arr.sort((a,b)=>a.g-b.g);const pick=arr.slice(0,n);return{sum:pick.reduce((a,b)=>a+b.g,0),pick};}
+  function calc(){
+    $('#rules').innerHTML=R.map(([n,lim])=>{const b=best(n);const ok=b.sum<=lim;const lack=b.sum-lim;
+      return `<div class="rule ${ok?'ok':'no'}"><div class="rn">${n}합 ${lim}</div><div class="rc">${b.pick.map(p=>p.n+' '+p.g).join(' + ')} = ${b.sum}</div><div class="rs">${ok?'✓ 충족':'합계 '+lack+'등급 개선 필요'}</div></div>`;}).join('');
+  }
+  calc();
+})();
+
+/* LEVEL TABS (P5) */
+(function(){
+  const L=[['최상위권','등급 내 경쟁력 향상','고난도 문항 · 시간 단축 · 실수 방지'],['1~2등급','목표 등급 안정화','등급컷보다 여유 있는 실력 확보'],['3~4등급','기본·중간 난도 정답률 향상','오답 유형 분석 · 반복 풀이'],['5등급 이하','기초 학력 보완','개념 복습 · 기본 문제 반복'],['영어 취약','영어 등급 개선','매일 어휘 · 구문 · 독해'],['탐구 취약','통합사회·과학 기초 확보','고1 교과서 및 핵심 개념 복습'],['수시 중심','수능 최저 충족','목표 대학별 등급 조합 설정'],['정시 중심','영역별 성취도 향상','등급 · 백분위 · 표준점수 관리']];
+  const tabs=$('#lvTabs'),pane=$('#lvPane');
+  L.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t[0];if(i===2)b.className='on';
+    b.onclick=()=>{tabs.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));show(i);};tabs.appendChild(b);});
+  function show(i){pane.innerHTML=`<div class="goalT">핵심 목표</div><div class="goalV">${L[i][1]}</div><div class="goalT" style="color:var(--teal)">겨울방학 실천</div><p style="font-size:16px;font-weight:700;margin-top:2px">${L[i][2]}</p>`;}
+  show(2);
+})();
+
+/* CHECKLIST */
+(function(){
+  const items=['희망 대학과 학과를 구체적으로 정했다.','목표 대학의 2028학년도 수능 최저 기준을 확인했다.','국어·수학·영어·탐구의 목표 등급을 정했다.','최근 모의고사 3회의 등급과 백분위를 비교했다.','자주 틀리는 문제 유형과 실수 원인을 파악했다.','매일 영어 공부 시간을 확보했다.','대수·미적분Ⅰ·확률과 통계의 취약 단원을 확인했다.','통합사회·통합과학 복습 계획을 세웠다.','한국사를 수능 직전까지 미루지 않기로 했다.','겨울방학 주간 학습 계획을 세웠다.'];
+  const KEY='kyungil_csat2027_check';let saved=[];
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){saved=[];}
+  const ul=$('#checkList');
+  items.forEach((t,i)=>{const li=document.createElement('li');li.innerHTML=`<label><input type="checkbox" ${saved[i]?'checked':''}><span>${t}</span></label>`;ul.appendChild(li);});
+  const boxes=[...ul.querySelectorAll('input')];
+  function upd(){const v=boxes.map(b=>b.checked);const n=v.filter(Boolean).length;const p=Math.round(n/items.length*100);
+    $('#ringArc').setAttribute('stroke-dasharray',p+' 100');$('#ringTxt').textContent=p+'%';
+    try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
+  boxes.forEach(b=>b.onchange=upd);upd();
+  $('#ckReset').onclick=()=>{boxes.forEach(b=>b.checked=false);upd();toast('초기화했습니다');};
+  $('#ckCopy').onclick=()=>{const txt='[나의 고3 준비 상태] '+$('#ringTxt').textContent+'\n'+items.map((t,i)=>(boxes[i].checked?'☑ ':'☐ ')+t).join('\n');
+    const done=()=>toast('복사했습니다');
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,()=>fallback(txt,done));}else fallback(txt,done);};
+  function fallback(t,cb){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');cb();}catch(e){toast('복사를 지원하지 않는 브라우저입니다');}a.remove();}
+})();
+
+/* D-DAY */
+(function(){const now=new Date();const t=new Date(2027,10,18);const a=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const d=Math.round((t-a)/86400000);$('#dday').textContent=d>0?d:(d===0?'DAY':'종료');})();
+
+/* SERIES */
+(function(){
+  const S=[['제1편','24,842명','수학 표준점수 1점','수학 1점의 놀라운 가치','중위권 동점자 집중, 같은 3등급의 차이, 실수 관리의 중요성','3~5등급 학생들의 학습 동기 강화','#D9442B','#s01'],
+  ['제2편','30.36%','영어 2등급 이내','절대평가의 착각','영어·한국사·제2외국어의 실제 성적 분포','소홀히 하기 쉬운 과목의 중요성','#1E7568','#s06'],
+  ['제3편','+92,016명','9월 모평 대비 응시자','모의고사가 수능의 전부는 아니다','응시 집단 변화, 등급컷 동점자, 성적표 읽는 법','안정적인 실력과 실전 대비','#17213A','#s11'],
+  ['제4편','2028','통합형 수능','너희가 치를 수능은 다르다','수학 출제 범위, 통합사회·통합과학, 선택과목 폐지','취약 과목을 보완하는 학습 전략','#2F5DA8','#s08'],
+  ['제5편','D-'+$('#dday').textContent,'오늘 기준','겨울방학, 무엇을 공부할까?','수능 최저 설계, 성적 수준별 전략, 실천 체크리스트','데이터를 학습 행동으로 연결','#8A5A2B','#p5']];
+  $('#series').innerHTML=S.map(s=>`<a class="sc-card" href="${s[7]}" style="background:${s[6]};text-decoration:none"><span class="ep">${s[0]}</span><span class="hn num">${s[1]}</span><span class="hl">${s[2]}</span><span class="tt">${s[3]}</span><span class="ds">${s[4]}</span><span class="ai">목표 · ${s[5]} →</span></a>`).join('');
+})();
+
+/* FIXES */
+(function(){
+  const F=[['수학 1점으로 2만 4천 명 추월','표준점수 115→116점의 동점자 포함 누적 인원 차이가 24,842명'],['원점수 한 문제로 2만 등 상승','원점수와 표준점수의 관계가 달라 단정 불가'],['9만 명 대부분이 N수생','추가 응시자의 구체적인 구성은 확인 불가'],['모평 백분위는 실제보다 후하다','시험별 응시 집단이 달라 직접 비교 주의'],['아랍어 45점 만점이 1등급','50점 만점에 45점 이상'],['한국사 5등급 이하가 20점 이하','25점 미만'],['생활과 윤리 원점수 1점에 두 등급 하락','표준점수 63→61점, 2점 차이로 두 등급 하락'],['생활과 윤리 58점 동점자 24,419명','도수분포 원자료상 7,527명'],['국어 만점자 208명·수학 만점자 605명','최고 표준점수 취득자 수'],['수학 미응시자는 수포자','미응시 이유 확인 불가'],['남학생의 자연계열 대학 경쟁이 더 치열','실제 대학 지원 집단 자료가 필요'],['2028에도 동일한 점수 병목 현상 발생','가능성은 있지만 실제 분포는 예측 불가']];
+  $('#fixes').innerHTML='<p style="font-size:14px;color:var(--ink2);margin-bottom:4px">교육자료는 학생에게 직접 영향을 주므로 흥미로운 표현보다 정확성을 우선했습니다.</p>'+F.map(f=>`<div class="fix"><div class="x">${f[0]}</div><div class="o">${f[1]}</div></div>`).join('')+'<p class="src" style="margin-top:8px">2028학년도 모의평가 일정 변경에 관한 주장은 공식 시행계획으로 확인되지 않아 제외했습니다.</p>';
+})();
+
+/* REVEAL + BARS + NAV */
+(function(){
+  const fills=()=>document.querySelectorAll('.fill[data-w]');
+  const fire=el=>{el.classList.add('in');el.querySelectorAll('.fill[data-w]').forEach(f=>f.style.width=Math.min(100,+f.dataset.w)+'%');};
+  if('IntersectionObserver' in window&&!reduce){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fire(e.target);io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  }else{document.querySelectorAll('.reveal').forEach(fire);fills().forEach(f=>f.style.width=Math.min(100,+f.dataset.w)+'%');}
+  const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const top=$('#totop');top.onclick=()=>window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+  let tick=false;
+  function onScroll(){const y=window.scrollY;const h=document.documentElement.scrollHeight-innerHeight;$('#prog').style.width=(y/h*100)+'%';
+    top.classList.toggle('show',y>800);
+    let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)cur=i;});
+    links.forEach((a,i)=>{const on=i===cur;if(on&&!a.classList.contains('act')){const w=a.parentElement;w.scrollLeft=a.offsetLeft-w.clientWidth/2+a.offsetWidth/2;}a.classList.toggle('act',on);});
+    tick=false;}
+  window.addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll);}},{passive:true});
+})();
+</script>
+</body>
+</html>
