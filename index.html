@@ -6,9 +6,6 @@
 <title>숫자가 말하는 고3 공부법 | 2027 수능 데이터 리포트 · 창원경일고</title>
 <meta name="description" content="2027학년도 수능 채점 결과(평가원)를 분석해 예비 고3에게 필요한 12가지 학습 전략을 정리한 창원경일고 진로진학부 자료">
 <meta name="theme-color" content="#F4EEE3">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&display=swap">
 <style>
 :root{
   --paper:#F4EEE3; --paper2:#EAE2D3; --card:#FFFDF8;
@@ -298,6 +295,8 @@ footer a{color:var(--mark)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 @media (min-width:700px){body{font-size:17px}.stats{grid-template-columns:repeat(4,1fr)}}
 @media print{.toc,.totop,.hero-cta,.check-foot,.ctrl{display:none!important}body{background:#fff}.panel,.calc{box-shadow:none}.reveal{opacity:1;transform:none}details.acc{display:block}details.acc .in{display:block}}
+
+html{scroll-padding-top:76px} .reveal{opacity:1;transform:none} .ctrl input{min-width:0} .hbar .row{grid-template-columns:minmax(62px,86px) minmax(0,1fr) 72px} .calc select{max-width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:white} .calc .sub{grid-template-columns:76px minmax(0,1fr)} .gpick button{min-height:44px} .stamp{pointer-events:none} @media(max-width:480px){.stamp{display:none}.gpick{grid-template-columns:repeat(5,1fr)}.calc .sub{grid-template-columns:1fr}.opt{flex-wrap:wrap}.bignum .n{font-size:clamp(54px,17vw,90px)}.panel h4{flex-wrap:wrap}.stats .v{overflow-wrap:anywhere}.range .lb2{font-size:10px}} @media print{.fill[data-w]{print-color-adjust:exact}.panel,.twin,.todo,.calc{break-inside:avoid}.stamp{display:none}footer{background:white;color:black}footer h5,footer p{color:black!important}}
 </style>
 </head>
 <body>
@@ -313,13 +312,13 @@ footer a{color:var(--mark)}
     <p class="lede">등급컷만 보면 놓치는 것이 있습니다. 평가원이 공개한 점수별 인원 자료를 한 줄씩 읽으면, <strong>작은 점수 차이가 얼마나 큰 결과를 만드는지</strong> 보입니다.</p>
 
     <div class="bignum">
-      <span class="n num" id="heroNum">0</span><span class="u">명</span>
+      <span class="n num" id="heroNum">24,842</span><span class="u">명</span>
       <span class="c">2027 수능 수학에서 <strong>표준점수 115점 한 점</strong>에 모인 학생 수</span>
     </div>
     <div class="crowd" id="crowd" aria-hidden="true"></div>
-    <p class="crowd-cap">점 1개 = 약 1,000명. 116점이 되면 이 학생들보다 모두 위에 섭니다.</p>
-    <div class="hero-cta">
-      <a class="btn" href="#explorer">내 점수 위치 찾아보기 ↓</a>
+    <p class="crowd-cap">색칠된 점 1개 ≈ 1,000명. 115점 이상과 116점 이상 누적 인원의 차이는 24,842명입니다.</p>
+    <p class="note">현재 고2 대상 · 2027학년도 실측 통계는 2028학년도 성적 예측치가 아닙니다. 점수 체험은 과거 시험의 평가 원리를 이해하는 용도입니다.</p><div class="hero-cta">
+      <a class="btn" href="#explorer">2027 점수 분포 체험하기 ↓</a>
       <a class="btn ghost" href="#p5">겨울방학 점검표</a>
     </div>
   </div>
@@ -330,9 +329,8 @@ footer a{color:var(--mark)}
     <a href="#p1">① 점수의 비밀</a>
     <a href="#p2">② 과목별 전략</a>
     <a href="#p3">③ 실전 전략</a>
-    <a href="#p4">④ 교사용</a>
-    <a href="#p5">⑤ 겨울방학 실천</a>
-    <a href="#p6">⑥ 핵심 교훈</a>
+    <a href="#p5">④ 겨울방학 실천</a>
+    <a href="#p6">⑤ 핵심 교훈</a>
   </div>
   <div class="prog" id="prog"></div>
 </nav>
@@ -357,8 +355,8 @@ footer a{color:var(--mark)}
           <button data-sub="kor" role="tab" aria-selected="false">국어</button>
         </div>
       </div>
-      <p class="ex-title">내 표준점수는 전국 몇 등?</p>
-      <p class="ex-sub">막대를 누르거나 슬라이더를 움직여 보세요. 막대 높이 = 그 점수를 받은 학생 수</p>
+      <p class="ex-title">2027 표준점수별 전국 위치 체험</p>
+      <p class="ex-sub">막대를 누르거나 슬라이더를 움직여 보세요. 막대 높이 = 해당 점수 인원. 실제 취득자가 있는 점수만 선택됩니다.</p>
       <div class="hist" id="hist" aria-hidden="true"></div>
       <div class="hist-ax"><span id="axMin">59</span><span>← 낮은 점수 · 높은 점수 →</span><span id="axMax">139</span></div>
       <div class="legend"><span><i style="background:#F0A08F"></i>1등급</span><span><i style="background:#E9C46A"></i>2등급</span><span><i style="background:#8FD3C3"></i>3등급</span><span><i style="background:#9DB8E6"></i>4등급</span><span><i style="background:rgba(255,255,255,.28)"></i>5등급 이하</span></div>
@@ -399,7 +397,7 @@ footer a{color:var(--mark)}
   <article class="story reveal" id="s02">
     <span class="sno">02</span>
     <h3>1등급 학생 중 상당수가 등급컷에 ‘걸쳐’ 있다</h3>
-    <p>등급컷 점수를 딱 받은 학생이 1등급 안에서 차지하는 비율입니다. 빨간 부분은 <strong>표준점수가 한 점만 낮았어도 2등급</strong>이었을 학생들입니다.</p>
+    <p>등급컷 점수를 딱 받은 학생이 1등급 안에서 차지하는 비율입니다. 빨간 부분은 <strong>이 시험에서 표준점수가 1점 낮았다면 2등급</strong>이었을 학생들입니다.</p>
     <div class="panel">
       <h4>1등급 학생 중 등급컷 동점자 비율 <span>2027 수능</span></h4>
       <p style="font-weight:800;font-size:14.5px;margin-top:4px">수학 1등급 25,586명 중 127점 9,012명</p>
@@ -426,7 +424,7 @@ footer a{color:var(--mark)}
         <div class="stat red"><div class="v num">605<small>명</small></div><div class="l">수학 최고 표준점수(139점) 인원</div></div>
       </div>
     </div>
-    <p>수능 최저에서는 같은 1등급으로 인정되지만, 정시에서는 표준점수·백분위·대학별 환산점수에 따라 경쟁력이 달라집니다.</p>
+    <p>해당 영역을 등급으로 반영하는 수능 최저에서는 같은 1등급으로 인정되지만, 정시에서는 표준점수·백분위·대학별 환산점수에 따라 경쟁력이 달라집니다.</p>
     <p class="note">208명과 605명은 <strong>최고 표준점수 취득자 수</strong>이며, 원점수 만점자 수와 반드시 같지는 않습니다.</p>
     <div class="todo"><b class="t">예비 고3 실천 전략</b><p>상위권은 1등급을 최종 목표로 삼지 말고, <strong>1등급 안에서의 상대적 위치</strong>를 계속 끌어올리자.</p></div>
   </article>
@@ -535,13 +533,13 @@ footer a{color:var(--mark)}
       <div id="tamgu"></div>
       <p class="src">출처: 평가원 별첨1 응시자 현황</p>
     </div>
-    <p>2027 수능에서 <strong>미적분 응시자 중 33.88%</strong>가 사회탐구만 응시했습니다. 과목을 골라 약점을 피하는 전략이 가능했던 마지막 해입니다.</p>
+    <p>2027 수능에서 <strong>미적분 응시자 중 33.88%</strong>가 사회탐구만 응시했습니다. 선택과목 조합을 활용할 수 있었던 마지막 해입니다. 선택 이유나 유불리는 이 통계만으로 알 수 없습니다.</p>
     <div class="flip">
       <div class="era old"><div class="yr">~ 2027학년도</div><div class="nm">선택형 수능</div>
-        <dl><dt>수학</dt><dd>공통 + 확통·미적분·기하 중 택1</dd><dt>탐구</dt><dd>사회·과학탐구 중 최대 2과목 선택</dd></dl></div>
+        <dl><dt>국어</dt><dd>공통 + 화법과 작문·언어와 매체 중 택1</dd><dt>수학</dt><dd>공통 + 확통·미적분·기하 중 택1</dd><dt>탐구</dt><dd>사회·과학탐구 중 최대 2과목 선택</dd></dl></div>
       <div class="arrow">▼ 예비 고3부터 ▼</div>
       <div class="era new"><div class="yr">2028학년도 ~</div><div class="nm">통합형 수능</div>
-        <dl><dt>수학</dt><dd>대수 · 미적분Ⅰ · 확률과 통계 (선택 없음)</dd><dt>탐구</dt><dd>사회·과학탐구 응시자는 통합사회 + 통합과학 모두 응시</dd></dl></div>
+        <dl><dt>국어</dt><dd>화법과 언어·독서와 작문·문학</dd><dt>수학</dt><dd>대수 · 미적분Ⅰ · 확률과 통계 (선택 없음)</dd><dt>탐구</dt><dd>사회·과학탐구 응시자는 통합사회 + 통합과학 모두 응시 (성적 별도 산출)</dd><dt>제2외국어</dt><dd>20문항·30분, 9과목 중 택1</dd></dl></div>
     </div>
     <p class="src">교육부 2028학년도 대학수학능력시험 시행 안내 기준</p>
     <div class="panel">
@@ -644,7 +642,7 @@ footer a{color:var(--mark)}
     <span class="sno">12</span>
     <h3>수능 최저는 미리 설계해야 한다</h3>
     <div class="panel">
-      <h4>2027 주요 영역 누적 등급 비율 <span>상위 몇 %까지?</span></h4>
+      <h4>2027 주요 영역 누적 등급 비율 <span>해당 영역 응시자 대비 비율</span></h4>
       <div id="cumBars"></div>
       <p class="src">영어는 절대평가라 국어·수학과 평가 방식이 다릅니다. 과목별 학습 난이도로 직접 비교할 수는 없습니다.</p>
     </div>
@@ -652,9 +650,9 @@ footer a{color:var(--mark)}
 
     <div class="calc" id="calc">
       <h4 style="font-size:17px;font-weight:900;margin-bottom:2px">나의 수능 최저 시뮬레이터</h4>
-      <p style="font-size:13.5px;color:var(--mute);margin-bottom:6px">과목별 예상 등급을 눌러 보세요. 가장 유리한 조합을 자동으로 찾습니다.</p>
+      <p style="font-size:13.5px;color:var(--mute);margin-bottom:6px">과목별 예상 등급을 눌러 보세요. 통합사회·통합과학을 따로 입력하고 탐구 반영 방식을 선택하세요. 실제 대학 판정이 아닌 등급합 연습입니다.</p>
       <div id="calcRows"></div>
-      <label class="opt"><input type="checkbox" id="noMath"> 수학을 제외하고 계산 (일부 대학·전형 유형)</label>
+      <label class="opt">탐구 반영 방식 <select id="tamMode"><option value="best">두 과목 중 높은 등급</option><option value="avg">두 과목 평균 (반올림 없음)</option><option value="social">통합사회만</option><option value="science">통합과학만</option></select></label><label class="opt"><input type="checkbox" id="noMath"> 수학 제외</label><label class="opt"><input type="checkbox" id="mustMath"> 수학 필수 포함</label><p class="src">탐구는 한 영역으로 계산하는 가상 예시입니다. 한국사 조건은 계산하지 않습니다.</p>
       <div class="rules" id="rules"></div>
       <p class="src" style="margin-top:10px">일반적인 등급합 계산 예시입니다. 실제 대학별 필수 영역, 통합사회·통합과학 반영 방법, 한국사 조건은 반드시 따로 확인하세요.</p>
     </div>
@@ -662,48 +660,21 @@ footer a{color:var(--mark)}
   </article>
 </section>
 
-<!-- ================= PART 4 ================= -->
-<section class="part" id="p4">
-  <div class="part-head"><span class="pn">4</span><small>PART 4</small><h2>교사·관리자가 참고할 추가 분석</h2></div>
-  <article class="story reveal">
-    <span class="sno">13</span>
-    <h3>전국 남학생의 수학 성적 분포</h3>
-    <div class="teacher">
-      <span class="badge">교내 진학지도 참고용</span>
-      <p style="margin-top:10px;font-size:15px">학생·학부모 공개 자료보다는 교내 분석용으로 가치가 있습니다.</p>
-      <p style="font-weight:800;font-size:14px;margin-top:12px">1등급 학생의 남녀 구성</p>
-      <p style="font-size:13px;margin-top:6px">국어 1등급</p>
-      <div class="stack"><div style="flex:55.93;background:var(--blue)">남 55.93%</div><div style="flex:44.07;background:var(--red)">여 44.07%</div></div>
-      <p style="font-size:13px;margin-top:6px">수학 1등급</p>
-      <div class="stack"><div style="flex:74.93;background:var(--blue)">남 74.93%</div><div style="flex:25.07;background:var(--red)">여 25.07%</div></div>
-      <p style="margin-top:14px;font-size:15px">더 의미 있는 것은 <strong>성별 응시 집단 안에서 1등급을 받은 비율</strong>입니다.</p>
-      <div class="tscroll"><table class="tbl">
-        <tr><th>영역</th><th class="r">전체</th><th class="r">남학생 중</th><th class="r">여학생 중</th></tr>
-        <tr><td>국어</td><td class="r">4.75%</td><td class="r">5.16%</td><td class="r">4.31%</td></tr>
-        <tr class="hl"><td>수학</td><td class="r">5.49%</td><td class="r"><strong>7.86%</strong></td><td class="r">2.88%</td></tr>
-      </table></div>
-      <p class="src">계산: 수학 남학생 1등급 19,171명 ÷ 남학생 응시자 243,875명 × 100 ≈ 7.86% (평가원 별첨4 성별 도수분포)</p>
-      <p style="font-size:15px;margin-top:10px">창원경일고는 남자고등학교이므로, 본교 수능 결과를 전국 전체뿐 아니라 <strong>전국 남학생 집단과도 비교</strong>할 수 있습니다.</p>
-      <p class="note">이 자료만으로 자연계열 대학의 실제 경쟁률이나 특정 성별의 합격 가능성을 판단할 수는 없습니다. 대학별 지원자 자료가 별도로 필요합니다.</p>
-    </div>
-  </article>
-</section>
-
 <!-- ================= PART 5 ================= -->
 <section class="part" id="p5">
-  <div class="part-head"><span class="pn">5</span><small>PART 5</small><h2>예비 고3 겨울방학 실천 가이드</h2></div>
+  <div class="part-head"><span class="pn">4</span><small>PART 4</small><h2>예비 고3 겨울방학 실천 가이드</h2></div>
   <article class="story reveal">
     <div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:4px 4px 0 var(--red)">
-      <div><small style="font-size:12.5px;font-weight:800;color:var(--mute)">2028학년도 수능 · 2027.11.18.(목)</small><div class="dday"><span style="font-size:20px">D-</span><span class="num" id="dday" style="font-size:52px;line-height:1;color:var(--red)">343</span></div></div>
+      <div><small style="font-size:12.5px;font-weight:800;color:var(--mute)">2028학년도 수능 · 2027.11.18.(목)</small><div class="dday"><span class="num" id="dday" style="font-size:52px;line-height:1;color:var(--red)">D-343</span></div></div>
       <div style="text-align:right;font-size:13px;color:var(--ink2)">오늘 기준<br>자동 계산</div>
     </div>
-    <h3 style="margin-top:22px">나는 어떤 학생? 성적 수준별 권장 방향</h3>
+    <div class="panel"><h4>오늘부터 7일, 이렇게 시작해 보세요</h4><table class="tbl"><tr><th>언제</th><th>권장 실천</th></tr><tr><td>매일</td><td>영어 어휘·독해 30분, 수학 오답 3문제 재풀이</td></tr><tr><td>월·수·금</td><td>통합사회·통합과학 취약 개념 각 20분</td></tr><tr><td>화·목</td><td>국어 화법과 언어·독서와 작문·문학 취약 유형 복습</td></tr><tr><td>주말</td><td>한국사 복습, 오답 원인 기록, 다음 주 계획 수정</td></tr></table><p class="src">시간과 분량은 권장 예시이며 개인별로 조정하세요.</p></div><h3 style="margin-top:22px">나는 어떤 학생? 성적 수준별 권장 방향</h3>
     <div class="tabs" id="lvTabs"></div>
     <div class="tabpane" id="lvPane"></div>
 
     <div class="check" id="check">
       <div class="check-head">
-        <svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="3.4"/><circle id="ringArc" cx="18" cy="18" r="15.9" fill="none" stroke="#FFD84D" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 100" transform="rotate(-90 18 18)"/><text id="ringTxt" x="18" y="21" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="900">0%</text></svg>
+        <svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="3.4"/><circle id="ringArc" pathLength="100" cx="18" cy="18" r="15.9" fill="none" stroke="#FFD84D" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 100" transform="rotate(-90 18 18)"/><text id="ringTxt" x="18" y="21" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="900">0%</text></svg>
         <div><b>나의 고3 준비 상태</b><small>체크하면 이 기기에 저장됩니다</small></div>
       </div>
       <ul id="checkList"></ul>
@@ -715,7 +686,7 @@ footer a{color:var(--mark)}
 
 <!-- ================= PART 6 ================= -->
 <section class="part" id="p6">
-  <div class="part-head"><span class="pn">6</span><small>PART 6</small><h2>2027 수능이 예비 고3에게 주는 교훈</h2></div>
+  <div class="part-head"><span class="pn">5</span><small>PART 5</small><h2>2027 수능이 예비 고3에게 주는 교훈</h2></div>
   <article class="story reveal">
     <div class="lessons">
       <div class="lesson"><span class="ln">01</span><div><b>중위권이라도 포기하지 마라.</b><span>작은 점수 향상으로도 전국 위치가 크게 달라진다.</span></div></div>
@@ -725,7 +696,7 @@ footer a{color:var(--mark)}
       <div class="lesson"><span class="ln">05</span><div><b>등급이 그대로라고 포기하지 마라.</b><span>백분위와 오답의 변화에서 자신의 성장을 발견하자.</span></div></div>
     </div>
 
-    <h3 style="margin-top:28px">함께 보면 좋은 카드뉴스 시리즈 5편</h3>
+    <h3 style="margin-top:28px">핵심 주제 다시 보기 · 6편</h3>
     <p style="font-size:14.5px">옆으로 넘겨 보세요 →</p>
     <div class="series" id="series"></div>
 
@@ -738,10 +709,10 @@ footer a{color:var(--mark)}
       <div class="in">
         <div class="fix"><strong>원점수</strong> — 시험지에서 맞힌 문제의 배점을 더한 점수 (예: 100점 만점에 84점)</div>
         <div class="fix"><strong>표준점수</strong> — 시험이 어려웠는지 쉬웠는지를 반영해 바꾼 점수. 국어·수학은 평균 100, 탐구는 평균 50이 되도록 맞춥니다.</div>
-        <div class="fix"><strong>백분위</strong> — 나보다 점수가 낮은 학생이 대략 몇 %인지 나타낸 값. 백분위 90이면 상위 약 10%</div>
+        <div class="fix"><strong>백분위</strong> — 자신보다 낮은 표준점수 인원과 동점자 인원의 절반을 고려해 산출하는 상대적 위치 지표. 동점자 포함 상위 비율과는 다릅니다.</div>
         <div class="fix"><strong>등급</strong> — 1~9등급. 국어·수학·탐구는 비율로(상대평가), 영어·한국사·제2외국어는 점수로(절대평가) 나눕니다.</div>
         <div class="fix"><strong>동점자</strong> — 같은 표준점수를 받은 학생. 동점자가 많을수록 1점이 바꾸는 순위 폭이 커집니다.</div>
-        <div class="fix"><strong>수능 최저학력기준</strong> — 수시에 합격하려면 수능에서 넘어야 하는 등급 조건 (예: 국·수·영·탐 중 3개 합 7 이내)</div>
+        <div class="fix"><strong>수능 최저학력기준</strong> — 일부 수시 전형에서 충족해야 하는 수능 성적 조건 (예: 국·수·영·탐 중 3개 합 7 이내)</div>
       </div>
     </details>
   </article>
@@ -751,18 +722,18 @@ footer a{color:var(--mark)}
 <footer>
   <div class="wrap">
     <p style="font-family:var(--serif);font-size:20px;font-weight:900;color:#fff">숫자가 말하는 고3 공부법</p>
-    <p>창원경일고등학교 진로진학부 · 자료 기준일 2026. 12. 10.</p>
+    <p>창원경일고등학교 진로진학부 · 자료 기준일 2026. 12. 10. · 수정판 v2</p>
     <h5>출처</h5>
     <ul>
       <li>한국교육과정평가원, 「2027학년도 대학수학능력시험 채점 결과」 보도자료 (2026.12.10.)</li>
       <li>평가원 별첨1 응시자 현황 · 별첨2 등급 구분 표준점수 · 별첨3 등급 구분 점수(절대평가) · 별첨4 표준점수 도수분포</li>
-      <li>교육부, 2028학년도 대학수학능력시험 시행일·시험체제 발표 (2025.1.20., 2025.6.2.)</li>
+      <li>교육부, <a href="https://www.goebc.kr/upload/bch-h/na/bbs_1308/2025/06/0614A6B0-DF42-0586-E98D-E827C2776EB9.pdf" target="_blank" rel="noopener noreferrer">2028학년도 대학수학능력시험 기본계획 (2025.6.)</a></li>
     </ul>
     <h5>읽을 때 주의할 점</h5>
     <ul>
-      <li>모든 수치는 2027학년도 수능 실제 결과이며, 2028 수능의 분포를 예측하지 않습니다.</li>
+      <li>2027학년도 통계와 자체 계산값을 사용하며, 2028 수능의 분포를 예측하지 않습니다.</li>
       <li>동점자 포함 상위 비율 = 해당 점수 이상 누적 인원 ÷ 해당 영역 응시자 수.</li>
-      <li>대학별 수능 최저·반영 방법은 각 대학 2028학년도 모집요강으로 꼭 확인하세요.</li>
+      <li>대학별 수능 최저·반영 방법은 2028학년도 시행계획을 참고하고 최종 모집요강으로 재확인하세요.</li>
     </ul>
   </div>
 </footer>
@@ -803,7 +774,7 @@ function gradeOf(sub,s){const c=CUTS[sub];for(let i=0;i<c.length;i++){if(s>=c[i]
     rows=data();hist.innerHTML='';
     const mx=Math.max(...rows.map(r=>r[3]));
     rows.forEach((r,i)=>{const d=document.createElement('div');const g=gradeOf(sub,r[0]);
-      d.style.height=Math.max(2,r[3]/mx*100)+'%';if(g<=4)d.className='g'+g;d.dataset.i=i;
+      d.style.height=(r[3]/mx*100)+'%';if(g<=4)d.className='g'+g;d.dataset.i=i;
       d.title=r[0]+'점 '+fmt(r[3])+'명';hist.appendChild(d);});
     slider.max=rows.length-1;$('#axMin').textContent=rows[0][0];$('#axMax').textContent=rows[rows.length-1][0];
   }
@@ -818,7 +789,7 @@ function gradeOf(sub,s){const c=CUTS[sub];for(let i=0;i<c.length;i++){if(s>=c[i]
     $('#exRank').textContent=fmt(cum-tie+1)+' ~ '+fmt(cum)+'위';
     let msg;
     if(idx<rows.length-1){const nx=rows[idx+1][0];const ncum=cumAt(idx+1);const gap=cum/TOTAL[sub]*100-ncum/TOTAL[sub]*100;
-      msg=`${s}점 → ${nx}점이 되면 동점자 ${fmt(tie)}명 위로 올라섭니다. 상위 비율 약 ${gap.toFixed(2)}%p 개선`;
+      msg=`${s}점 → ${nx}점이 되면 동점자 포함 누적 인원이 ${fmt(cum-ncum)}명 감소합니다. 누적 상위 비율 ${gap.toFixed(2)}%p 감소`;
       const ng=gradeOf(sub,nx);if(ng<g)msg+=` · ${ng}등급 진입!`;}
     else msg=`최고 표준점수입니다. 이 점수를 받은 학생은 ${fmt(tie)}명이었습니다.`;
     $('#exMsg').textContent=msg;
@@ -829,7 +800,7 @@ function gradeOf(sub,s){const c=CUTS[sub];for(let i=0;i<c.length;i++){if(s>=c[i]
   let drag=false;
   hist.addEventListener('pointerdown',e=>{drag=true;pick(e);});
   hist.addEventListener('pointermove',e=>{if(drag)pick(e);});
-  window.addEventListener('pointerup',()=>drag=false);
+  window.addEventListener('pointerup',()=>drag=false);window.addEventListener('pointercancel',()=>drag=false);
   function pick(e){const rc=hist.getBoundingClientRect();const p=(e.clientX-rc.left)/rc.width;setIdx(Math.round(p*(rows.length-1)));}
   slider.addEventListener('input',()=>setIdx(+slider.value));
   $('#minus').onclick=()=>setIdx(idx-1);$('#plus').onclick=()=>setIdx(idx+1);
@@ -869,8 +840,8 @@ drawRange($('#rgK'),130,139,'var(--ink)');drawRange($('#rgM'),127,139,'var(--red
 (function(){
   const D=[['사회탐구만',57.61,66.19],['과학탐구만',21.94,13.37],['사회+과학',16.40,16.16]];
   $('#tamgu').innerHTML=D.map(d=>`<p style="font-weight:800;font-size:14px;margin-top:8px">${d[0]}</p>
-  <div class="hbar" style="margin:2px 0"><div class="row"><span style="font-size:12.5px;color:var(--mute)">2026 수능</span><div class="track"><div class="fill" data-w="${d[1]/70*100}" style="background:#9AA0AE"></div></div><span class="v">${d[1]}%</span></div>
-  <div class="row hot"><span style="font-size:12.5px">2027 수능</span><div class="track"><div class="fill" data-w="${d[2]/70*100}"></div></div><span class="v">${d[2]}%</span></div></div>`).join('');
+  <div class="hbar" style="margin:2px 0"><div class="row"><span style="font-size:12.5px;color:var(--mute)">2026 수능</span><div class="track"><div class="fill" data-w="${d[1]}" style="background:#9AA0AE"></div></div><span class="v">${d[1]}%</span></div>
+  <div class="row hot"><span style="font-size:12.5px">2027 수능</span><div class="track"><div class="fill" data-w="${d[2]}"></div></div><span class="v">${d[2]}%</span></div></div>`).join('');
 })();
 
 /* TYPE TABS (08) */
@@ -898,8 +869,8 @@ drawRange($('#rgK'),130,139,'var(--ink)');drawRange($('#rgM'),127,139,'var(--red
 
 /* CUM BARS (12) */
 (function(){
-  // cumulative: 국어 4.75/11.63/23.07, 수학 5.49/11.80/24.81, 영어 9.76/30.36/57.87
-  const D=[['국어',[4.75,11.63,23.07]],['수학',[5.49,11.80,24.81]],['영어',[9.76,30.36,57.87]]];
+  // cumulative: 국어 4.75/11.63/23.07, 수학 5.49/11.80/24.81, 영어 9.76/30.36/57.88
+  const D=[['국어',[4.75,11.63,23.07]],['수학',[5.49,11.80,24.81]],['영어',[9.76,30.36,57.88]]];
   const col=['#17213A','#1E7568','#E9C46A'];
   $('#cumBars').innerHTML=`<div class="stack-leg" style="margin-bottom:6px"><span><i style="background:${col[0]}"></i>1등급 이내</span><span><i style="background:${col[1]}"></i>2등급 이내</span><span><i style="background:${col[2]}"></i>3등급 이내</span></div>`+
   D.map(d=>`<div class="hbar" style="margin:6px 0"><div class="row" style="grid-template-columns:44px 1fr"><b>${d[0]}</b><div class="track" style="height:30px">
@@ -909,19 +880,18 @@ drawRange($('#rgK'),130,139,'var(--ink)');drawRange($('#rgM'),127,139,'var(--red
 
 /* CALC (12) */
 (function(){
-  const subs=[['국어',3],['수학',4],['영어',3],['탐구',3]];const state=subs.map(s=>s[1]);
+  const subs=[['국어',3],['수학',4],['영어',3],['통합사회',3],['통합과학',4]];const state=subs.map(s=>s[1]);
   const rowsEl=$('#calcRows');
   subs.forEach((s,i)=>{const w=document.createElement('div');w.className='sub';
     w.innerHTML=`<label>${s[0]}</label><div class="gpick" role="group" aria-label="${s[0]} 등급">${[1,2,3,4,5,6,7,8,9].map(g=>`<button data-g="${g}" class="${g===s[1]?'on':''}" aria-label="${s[0]} ${g}등급">${g}</button>`).join('')}</div>`;
     w.querySelectorAll('button').forEach(b=>b.onclick=()=>{state[i]=+b.dataset.g;w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));calc();});
     rowsEl.appendChild(w);});
-  $('#noMath').onchange=calc;
+  $('#tamMode').onchange=calc;$('#noMath').onchange=()=>{if($('#noMath').checked)$('#mustMath').checked=false;calc();};$('#mustMath').onchange=()=>{if($('#mustMath').checked)$('#noMath').checked=false;calc();};
   const R=[[2,4],[2,5],[2,6],[3,6],[3,7],[3,8],[3,9]];
-  function best(n){const ex=$('#noMath').checked;let arr=subs.map((s,i)=>({n:s[0],g:state[i]})).filter(x=>!(ex&&x.n==='수학'));
-    arr.sort((a,b)=>a.g-b.g);const pick=arr.slice(0,n);return{sum:pick.reduce((a,b)=>a+b.g,0),pick};}
+  function best(n){const ex=$('#noMath').checked;let arr=subs.slice(0,3).map((s,i)=>({n:s[0],g:state[i]})).filter(x=>!(ex&&x.n==='수학'));const mode=$('#tamMode').value;const tg=mode==='avg'?(state[3]+state[4])/2:mode==='social'?state[3]:mode==='science'?state[4]:Math.min(state[3],state[4]);arr.push({n:'탐구',g:tg});arr.sort((a,b)=>a.g-b.g);const pick=$('#mustMath').checked?[arr.find(x=>x.n==='수학'),...arr.filter(x=>x.n!=='수학').slice(0,n-1)]:arr.slice(0,n);return{sum:pick.reduce((a,b)=>a+b.g,0),pick};}
   function calc(){
     $('#rules').innerHTML=R.map(([n,lim])=>{const b=best(n);const ok=b.sum<=lim;const lack=b.sum-lim;
-      return `<div class="rule ${ok?'ok':'no'}"><div class="rn">${n}합 ${lim}</div><div class="rc">${b.pick.map(p=>p.n+' '+p.g).join(' + ')} = ${b.sum}</div><div class="rs">${ok?'✓ 충족':'합계 '+lack+'등급 개선 필요'}</div></div>`;}).join('');
+      return `<div class="rule ${ok?'ok':'no'}"><div class="rn">${n}합 ${lim}</div><div class="rc">${b.pick.map(p=>p.n+' '+p.g).join(' + ')} = ${b.sum}</div><div class="rs">${ok?'✓ 예시 조건 충족':'합계 '+lack+'등급 개선 필요'}</div></div>`;}).join('');
   }
   calc();
 })();
@@ -938,55 +908,54 @@ drawRange($('#rgK'),130,139,'var(--ink)');drawRange($('#rgM'),127,139,'var(--red
 
 /* CHECKLIST */
 (function(){
-  const items=['희망 대학과 학과를 구체적으로 정했다.','목표 대학의 2028학년도 수능 최저 기준을 확인했다.','국어·수학·영어·탐구의 목표 등급을 정했다.','최근 모의고사 3회의 등급과 백분위를 비교했다.','자주 틀리는 문제 유형과 실수 원인을 파악했다.','매일 영어 공부 시간을 확보했다.','대수·미적분Ⅰ·확률과 통계의 취약 단원을 확인했다.','통합사회·통합과학 복습 계획을 세웠다.','한국사를 수능 직전까지 미루지 않기로 했다.','겨울방학 주간 학습 계획을 세웠다.'];
+  const items=['희망 대학과 학과를 구체적으로 정했다.','목표 대학의 2028학년도 시행계획 또는 모집요강에서 수능 최저 기준을 확인했다.','국어·수학·영어·탐구의 목표 등급을 정했다.','최근 모의고사 3회의 등급과 백분위를 비교했다.','자주 틀리는 문제 유형과 실수 원인을 파악했다.','매일 영어 공부 시간을 확보했다.','대수·미적분Ⅰ·확률과 통계의 취약 단원을 확인했다.','통합사회·통합과학 복습 계획을 세웠다.','한국사를 수능 직전까지 미루지 않기로 했다.','겨울방학 주간 학습 계획을 세웠다.'];
   const KEY='kyungil_csat2027_check';let saved=[];
-  try{saved=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){saved=[];}
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(saved))saved=[];}catch(e){saved=[];}
   const ul=$('#checkList');
   items.forEach((t,i)=>{const li=document.createElement('li');li.innerHTML=`<label><input type="checkbox" ${saved[i]?'checked':''}><span>${t}</span></label>`;ul.appendChild(li);});
   const boxes=[...ul.querySelectorAll('input')];
   function upd(){const v=boxes.map(b=>b.checked);const n=v.filter(Boolean).length;const p=Math.round(n/items.length*100);
-    $('#ringArc').setAttribute('stroke-dasharray',p+' 100');$('#ringTxt').textContent=p+'%';
+    $('#ringArc').setAttribute('stroke-dasharray',p+' '+(100-p));$('#ringTxt').textContent=p+'%';
     try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
   boxes.forEach(b=>b.onchange=upd);upd();
   $('#ckReset').onclick=()=>{boxes.forEach(b=>b.checked=false);upd();toast('초기화했습니다');};
   $('#ckCopy').onclick=()=>{const txt='[나의 고3 준비 상태] '+$('#ringTxt').textContent+'\n'+items.map((t,i)=>(boxes[i].checked?'☑ ':'☐ ')+t).join('\n');
     const done=()=>toast('복사했습니다');
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,()=>fallback(txt,done));}else fallback(txt,done);};
-  function fallback(t,cb){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');cb();}catch(e){toast('복사를 지원하지 않는 브라우저입니다');}a.remove();}
+  function fallback(t,cb){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{if(document.execCommand('copy'))cb();else toast('복사 실패: 브라우저 권한을 확인하세요');}catch(e){toast('복사를 지원하지 않는 브라우저입니다');}a.remove();}
 })();
 
 /* D-DAY */
-(function(){const now=new Date();const t=new Date(2027,10,18);const a=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const d=Math.round((t-a)/86400000);$('#dday').textContent=d>0?d:(d===0?'DAY':'종료');})();
+(function(){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());const v=Object.fromEntries(parts.map(p=>[p.type,p.value]));const d=Math.round((Date.UTC(2027,10,18)-Date.UTC(+v.year,+v.month-1,+v.day))/86400000);$('#dday').textContent=d>0?'D-'+d:(d===0?'D-DAY':'종료');})();
 
 /* SERIES */
 (function(){
-  const S=[['제1편','24,842명','수학 표준점수 1점','수학 1점의 놀라운 가치','중위권 동점자 집중, 같은 3등급의 차이, 실수 관리의 중요성','3~5등급 학생들의 학습 동기 강화','#D9442B','#s01'],
-  ['제2편','30.36%','영어 2등급 이내','절대평가의 착각','영어·한국사·제2외국어의 실제 성적 분포','소홀히 하기 쉬운 과목의 중요성','#1E7568','#s06'],
-  ['제3편','+92,016명','9월 모평 대비 응시자','모의고사가 수능의 전부는 아니다','응시 집단 변화, 등급컷 동점자, 성적표 읽는 법','안정적인 실력과 실전 대비','#17213A','#s11'],
-  ['제4편','2028','통합형 수능','너희가 치를 수능은 다르다','수학 출제 범위, 통합사회·통합과학, 선택과목 폐지','취약 과목을 보완하는 학습 전략','#2F5DA8','#s08'],
-  ['제5편','D-'+$('#dday').textContent,'오늘 기준','겨울방학, 무엇을 공부할까?','수능 최저 설계, 성적 수준별 전략, 실천 체크리스트','데이터를 학습 행동으로 연결','#8A5A2B','#p5']];
+  const S=[['제1편','24,842명','115점 동점자','수학 표준점수 1점의 가치','중위권 동점자 집중, 같은 3등급의 차이, 실수 관리의 중요성','3~5등급 학생들의 학습 동기 강화','#D9442B','#s01'],
+  ['제2편','57,131명','같은 3등급 내 누적 인원 차이','등급이 같아도 차이는 크다','백분위와 오답까지 함께 관리하기','성적 정체 극복','#6549A0','#s04'],['제3편','30.36%','영어 2등급 이내','절대평가의 착각','영어·한국사·제2외국어의 실제 성적 분포','소홀히 하기 쉬운 과목의 중요성','#1E7568','#s06'],
+  ['제4편','+92,016명','9월 모평 대비 응시자','모의고사가 수능의 전부는 아니다','응시 집단 변화, 등급컷 동점자, 성적표 읽는 법','안정적인 실력과 실전 대비','#17213A','#s11'],
+  ['제5편','2028','통합형 수능','너희가 치를 수능은 다르다','수학 출제 범위, 통합사회·통합과학, 선택과목 폐지','취약 과목을 보완하는 학습 전략','#2F5DA8','#s08'],
+  ['제6편',$('#dday').textContent,'오늘 기준','겨울방학, 무엇을 공부할까?','수능 최저 설계, 성적 수준별 전략, 실천 체크리스트','데이터를 학습 행동으로 연결','#8A5A2B','#p5']];
   $('#series').innerHTML=S.map(s=>`<a class="sc-card" href="${s[7]}" style="background:${s[6]};text-decoration:none"><span class="ep">${s[0]}</span><span class="hn num">${s[1]}</span><span class="hl">${s[2]}</span><span class="tt">${s[3]}</span><span class="ds">${s[4]}</span><span class="ai">목표 · ${s[5]} →</span></a>`).join('');
 })();
 
 /* FIXES */
 (function(){
   const F=[['수학 1점으로 2만 4천 명 추월','표준점수 115→116점의 동점자 포함 누적 인원 차이가 24,842명'],['원점수 한 문제로 2만 등 상승','원점수와 표준점수의 관계가 달라 단정 불가'],['9만 명 대부분이 N수생','추가 응시자의 구체적인 구성은 확인 불가'],['모평 백분위는 실제보다 후하다','시험별 응시 집단이 달라 직접 비교 주의'],['아랍어 45점 만점이 1등급','50점 만점에 45점 이상'],['한국사 5등급 이하가 20점 이하','25점 미만'],['생활과 윤리 원점수 1점에 두 등급 하락','표준점수 63→61점, 2점 차이로 두 등급 하락'],['생활과 윤리 58점 동점자 24,419명','도수분포 원자료상 7,527명'],['국어 만점자 208명·수학 만점자 605명','최고 표준점수 취득자 수'],['수학 미응시자는 수포자','미응시 이유 확인 불가'],['남학생의 자연계열 대학 경쟁이 더 치열','실제 대학 지원 집단 자료가 필요'],['2028에도 동일한 점수 병목 현상 발생','가능성은 있지만 실제 분포는 예측 불가']];
-  $('#fixes').innerHTML='<p style="font-size:14px;color:var(--ink2);margin-bottom:4px">교육자료는 학생에게 직접 영향을 주므로 흥미로운 표현보다 정확성을 우선했습니다.</p>'+F.map(f=>`<div class="fix"><div class="x">${f[0]}</div><div class="o">${f[1]}</div></div>`).join('')+'<p class="src" style="margin-top:8px">2028학년도 모의평가 일정 변경에 관한 주장은 공식 시행계획으로 확인되지 않아 제외했습니다.</p>';
+  $('#fixes').innerHTML='<p style="font-size:14px;color:var(--ink2);margin-bottom:4px">교육자료는 학생에게 직접 영향을 주므로 흥미로운 표현보다 정확성을 우선했습니다.</p>'+F.map(f=>`<div class="fix"><div class="x">${f[0]}</div><div class="o">${f[1]}</div></div>`).join('')+'<p class="src" style="margin-top:8px">2028학년도 모의평가 일정은 해당 연도 평가원 시행계획을 확인하세요.</p>';
 })();
 
 /* REVEAL + BARS + NAV */
 (function(){
   const fills=()=>document.querySelectorAll('.fill[data-w]');
   const fire=el=>{el.classList.add('in');el.querySelectorAll('.fill[data-w]').forEach(f=>f.style.width=Math.min(100,+f.dataset.w)+'%');};
-  if('IntersectionObserver' in window&&!reduce){
+  if(false){
     const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fire(e.target);io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
     document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   }else{document.querySelectorAll('.reveal').forEach(fire);fills().forEach(f=>f.style.width=Math.min(100,+f.dataset.w)+'%');}
   const links=[...document.querySelectorAll('.toc a')];const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
   const top=$('#totop');top.onclick=()=>window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
   let tick=false;
-  function onScroll(){const y=window.scrollY;const h=document.documentElement.scrollHeight-innerHeight;$('#prog').style.width=(y/h*100)+'%';
+  function onScroll(){const y=window.scrollY;const h=document.documentElement.scrollHeight-innerHeight;$('#prog').style.width=(h>0?Math.min(100,y/h*100):0)+'%';
     top.classList.toggle('show',y>800);
     let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)cur=i;});
     links.forEach((a,i)=>{const on=i===cur;if(on&&!a.classList.contains('act')){const w=a.parentElement;w.scrollLeft=a.offsetLeft-w.clientWidth/2+a.offsetWidth/2;}a.classList.toggle('act',on);});
